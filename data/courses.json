@@ -1,0 +1,4119 @@
+{
+ "source": "DATAtourisme",
+ "sourceUrl": "https://www.datatourisme.fr",
+ "licence": "Licence Ouverte (Etalab)",
+ "updated": "2026-12-26",
+ "count": 371,
+ "races": [
+  {
+   "id": "41b398a6-36d5-36bd-8e1d-d74c994453d5",
+   "name": "21ème Corrida des Tanneurs",
+   "date": "2026-12-26",
+   "town": "Boivre-la-Vallée",
+   "department": "86",
+   "distances": [],
+   "trail": false,
+   "url": "https://corrida-des-tanneurs-2026.onsinscrit.com/accueil.php"
+  },
+  {
+   "id": "e94df281-c48d-369f-a474-70ee10369ea2",
+   "name": "Corrida pédestre du vieux Boussac",
+   "date": "2026-12-26",
+   "town": "Boussac",
+   "department": "23",
+   "distances": [],
+   "trail": false,
+   "url": "http://www.courir36.fr/"
+  },
+  {
+   "id": "2b25c32f-46f0-3e56-8f22-67acce4544da",
+   "name": "Huot Corrida",
+   "date": "2026-12-26",
+   "town": "Saint-Mihiel",
+   "department": "55",
+   "distances": [
+    8
+   ],
+   "trail": false,
+   "url": "https://protiming.fr/events/8262-huot-corrida-de-saint-mihiel"
+  },
+  {
+   "id": "693490cc-6535-372c-bb1e-c4a08a2d178c",
+   "name": "Corrida \"La Hayboise\"",
+   "date": "2026-12-27",
+   "town": "Haybes",
+   "department": "08",
+   "distances": [
+    7.5
+   ],
+   "trail": false,
+   "url": "https://ledossard.com/"
+  },
+  {
+   "id": "c6e64954-954d-338a-8214-2d8bc32ff33c",
+   "name": "Corrida de Montluçon",
+   "date": "2026-12-27",
+   "town": "Montluçon",
+   "department": "03",
+   "distances": [],
+   "trail": false,
+   "url": "https://sportips.fr/inscription/MONTLU26"
+  },
+  {
+   "id": "76a03eac-ebd6-36af-bc0f-51eb81d5b6f6",
+   "name": "Corrida de Naussannes",
+   "date": "2026-12-27",
+   "town": "Naussannes",
+   "department": "24",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.klikego.com/inscription/corrida-de-naussannes-2026/running-course-a-pied/1637703991916-7"
+  },
+  {
+   "id": "d5c2503b-5be9-395a-be42-6d00f73fbf23",
+   "name": "Corrida de Vauzelles",
+   "date": "2026-12-27",
+   "town": "Varennes-Vauzelles",
+   "department": "58",
+   "distances": [],
+   "trail": false,
+   "url": "https://urls.fr/H3_kGi"
+  },
+  {
+   "id": "664e7ad7-4f54-3b32-94ae-84d815e3d904",
+   "name": "Course - Corrida Jean Ritzenthaler",
+   "date": "2026-12-27",
+   "town": "Kaysersberg Vignoble",
+   "department": "68",
+   "distances": [],
+   "trail": false,
+   "url": "http://csl-neuf-brisach-athletisme.fr/"
+  },
+  {
+   "id": "3f84180e-4089-3916-8ddc-56f73f042391",
+   "name": "La corrida de Saint-Paul de Vence",
+   "date": "2026-12-27",
+   "town": "Saint-Paul-de-Vence",
+   "department": "06",
+   "distances": [],
+   "trail": false,
+   "url": "https://la-corrida-de-saint-paul-de-vence.fr/"
+  },
+  {
+   "id": "2b2f699d-e5b4-3e12-8ad4-c9e0afc9fa97",
+   "name": "Urban Trail des Lumières",
+   "date": "2026-12-27",
+   "town": "Saint-Pol-de-Léon",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "af9df27b-47e5-3bc9-b4f0-8d058ba3b14f",
+   "name": "Corrida des Étoiles",
+   "date": "2026-12-30",
+   "town": "Rochechouart",
+   "department": "87",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.klikego.com/inscription/la-corrida-des-etoiles-2026/course-a-pied-running/1761079181557-3"
+  },
+  {
+   "id": "b2046aed-c908-34e1-a67e-8a1410cdad6c",
+   "name": "La Corrida Dinannaise",
+   "date": "2026-12-30",
+   "town": "Dinan",
+   "department": "22",
+   "distances": [],
+   "trail": false,
+   "url": "https://rance-jogging.com/la-corrida-dinnaise"
+  },
+  {
+   "id": "2f171708-fee7-370e-8250-1c9124783048",
+   "name": "Corrida de la Saint-Sylvestre",
+   "date": "2026-12-31",
+   "town": "Herserange",
+   "department": "54",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "9b89bc11-20b6-3b48-afbb-2465531e4643",
+   "name": "Noël saintais - Corrida de la Saint-Sylvestre",
+   "date": "2026-12-31",
+   "town": "Saintes",
+   "department": "17",
+   "distances": [
+    6.2
+   ],
+   "trail": false,
+   "url": "https://saintesathletisme.fr/"
+  },
+  {
+   "id": "9d9e443e-92f5-3478-b1d3-97e0ed7751db",
+   "name": "Course nature : La Détox du Causse",
+   "date": "2027-01-03",
+   "town": "Sébazac-Concourès",
+   "department": "12",
+   "distances": [
+    5,
+    12,
+    18
+   ],
+   "trail": false,
+   "url": "https://www.tickrace.com/courses/la-detox-du-causse-sebazac-concoures-2027?fbclid=IwY2xjawV1F51leHRuA2FlbQIxMABwZG9mBWJyaWQRME43UU9GZmhDU3lKM2pzejZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfS8NHaYFlHrDDB2PLjyuTUELtDS9N2uFzfdA15EJyA2GYpcUzYtNwaGJrkYU_aem_BzPT4X4x71Dt5dqsrVsAdw"
+  },
+  {
+   "id": "6fa34393-1e21-3154-94fe-874c487d9690",
+   "name": "Les Foulées Upiennes",
+   "date": "2027-01-03",
+   "town": "Upie",
+   "department": "26",
+   "distances": [
+    10,
+    14,
+    20
+   ],
+   "trail": false,
+   "url": "http://foulees-upiennes.com/"
+  },
+  {
+   "id": "ecfa4ead-0fbd-3d51-8db2-1371e25775a9",
+   "name": "Corrida de Buxy",
+   "date": "2027-01-09",
+   "town": "Buxy",
+   "department": "71",
+   "distances": [],
+   "trail": false,
+   "url": "https://fr.milesrepublic.com/event/corrida-de-buxy-751"
+  },
+  {
+   "id": "8789a616-39db-3d6f-af2d-bb0ed75d8d05",
+   "name": "Rurban Noz Trail",
+   "date": "2027-01-09",
+   "town": "Daoulas",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/loperhethon"
+  },
+  {
+   "id": "eada74b0-38ed-38f8-a842-af9f6b442956",
+   "name": "Trail blanc de Mouthe",
+   "date": "2027-01-09",
+   "town": "Mouthe",
+   "department": "25",
+   "distances": [],
+   "trail": true,
+   "url": "https://youtu.be/TAKqIjXv5L4"
+  },
+  {
+   "id": "f1b259a2-a053-3802-8840-8f643dca20d7",
+   "name": "Trail des Chesnay #7",
+   "date": "2027-01-09",
+   "town": "Fontaine-l'Abbé",
+   "department": "27",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.fontaine-labbe.fr/"
+  },
+  {
+   "id": "dc182273-8012-3a36-a76e-b74a6a4db734",
+   "name": "Trail Nocturne - La Folle Néteï",
+   "date": "2027-01-09",
+   "town": "Hillion",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.klikego.com/inscription/la-folle-netei-2027/running-course-a-pied/1537865935587-16"
+  },
+  {
+   "id": "5db731fd-da3e-3093-b239-4c4da94785c6",
+   "name": "Trail Red Night - Rando semi-nocturne",
+   "date": "2027-01-09",
+   "town": "Panzoult",
+   "department": "37",
+   "distances": [],
+   "trail": true,
+   "url": "https://sport.ikinoa.com/fr/evt/rednight"
+  },
+  {
+   "id": "73f01460-deeb-3e1a-9540-cf9b320f87f7",
+   "name": "Trail'Eurre Nocturne",
+   "date": "2027-01-09",
+   "town": "Eurre",
+   "department": "26",
+   "distances": [
+    7.5,
+    14
+   ],
+   "trail": true,
+   "url": "https://www.le-sportif.com/.../noctu.../trail-course-nature/"
+  },
+  {
+   "id": "b53d9d7f-bd74-3509-be56-7c90f60d98c6",
+   "name": "Urban Trail de Montpellier",
+   "date": "2027-01-09",
+   "town": "Montpellier",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "http://urbantrail.montpelliertriathlon.com/"
+  },
+  {
+   "id": "804002f6-1894-3d13-9dbc-5e7055879394",
+   "name": "Athlétisme : Championnats Départementaux de Cross-Country",
+   "date": "2027-01-10",
+   "town": "Béziers",
+   "department": "34",
+   "distances": [],
+   "trail": false,
+   "url": "https://comite34.athle.fr/"
+  },
+  {
+   "id": "2efd9e7d-1bc8-3e00-be41-f13c3fc56831",
+   "name": "Course de l'Épiphanie",
+   "date": "2027-01-10",
+   "town": "Fouras",
+   "department": "17",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://poussepiedsfouras.fr/"
+  },
+  {
+   "id": "d6fe44e7-f66d-3dfc-af22-1f008ef6fb40",
+   "name": "Les Foulées du Malbec",
+   "date": "2027-01-10",
+   "town": "Saint-Vincent-Rive-d'Olt",
+   "department": "46",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.lesfouleesdumalbec.fr/"
+  },
+  {
+   "id": "bd0c8fed-4000-384d-9652-174e83222d1d",
+   "name": "Nocti'Run Réséda",
+   "date": "2027-01-10",
+   "town": "Metz",
+   "department": "57",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=230601&RORG=OW"
+  },
+  {
+   "id": "ed7d4f75-03d8-353c-a43a-d17975841210",
+   "name": "Trail de Lamontjoie",
+   "date": "2027-01-10",
+   "town": "Lamontjoie",
+   "department": "47",
+   "distances": [],
+   "trail": true,
+   "url": "https://suagentriathlon.fr/"
+  },
+  {
+   "id": "296af34e-c343-3e5b-a222-bd8d77fdce37",
+   "name": "Trail Hivernal du Sancy",
+   "date": "2027-01-10",
+   "town": "Mont-Dore",
+   "department": "63",
+   "distances": [],
+   "trail": true,
+   "url": "https://orga.xttr63.com/organisations/trail-hivernal-sancy-mont-dore/presentation-trail-hivernal"
+  },
+  {
+   "id": "0fb63065-d392-3bf5-909a-10ce650ef471",
+   "name": "Trail Hivernal Les Mathes - La Palmyre",
+   "date": "2027-01-10",
+   "town": "Les Mathes",
+   "department": "17",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.trail-lesmathes-lapalmyre.com/"
+  },
+  {
+   "id": "c5b7d2ea-10dc-3f96-8765-dd388bec96ea",
+   "name": "8e édition du Métabief Snow Trail",
+   "date": "2027-01-16",
+   "town": "Métabief",
+   "department": "25",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "820d10f1-e96c-342f-b90d-1643e33cb7fa",
+   "name": "Course Nature Nocturne de Montsalès",
+   "date": "2027-01-16",
+   "town": "Montsalès",
+   "department": "12",
+   "distances": [],
+   "trail": false,
+   "url": "http://trailmontsales.free.fr/Accueil.html"
+  },
+  {
+   "id": "60072297-9fff-3a91-b065-3c509f7e160c",
+   "name": "La pote'trail - 11ème édition",
+   "date": "2027-01-16",
+   "town": "Lamballe-Armor",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/SportsDecouverteLaPoterie/"
+  },
+  {
+   "id": "7c42a1c6-cf53-3f5b-ae5a-db43951e1b82",
+   "name": "Serre Che Snow Trail",
+   "date": "2027-01-16",
+   "town": "La Salle-les-Alpes",
+   "department": "05",
+   "distances": [],
+   "trail": true,
+   "url": "https://trail-serre-chevalier.com/"
+  },
+  {
+   "id": "b56ab343-ee67-34d6-add2-f27452022b8d",
+   "name": "Trail Blanc étoilé de la Pierre Saint-Martin",
+   "date": "2027-01-16",
+   "town": "Arette",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://pyreneeschrono.fr/evenement/trail-blanc-etoile-de-la-pierre-saint-martin/"
+  },
+  {
+   "id": "aedc2352-3aaa-36c7-b2b6-03ee7b348703",
+   "name": "Trail d'Hiver des Gets 2027",
+   "date": "2027-01-16",
+   "town": "Les Gets",
+   "department": "74",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.lesgets.com/temps_fort/trail-dhiver-des-gets/"
+  },
+  {
+   "id": "38ecd453-e126-3921-876f-a34cbcf441a0",
+   "name": "Trail de la glissoire",
+   "date": "2027-01-16",
+   "town": "Avion",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://fr.milesrepublic.com/event/trail-de-la-glissoire-10286"
+  },
+  {
+   "id": "b1fd23a9-6e8a-3b4a-adb1-efc472bddd3a",
+   "name": "Bac Trail",
+   "date": "2027-01-17",
+   "town": "Saint-Ciers-sur-Gironde",
+   "department": "33",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.protiming.fr/events/8562-bac-trail"
+  },
+  {
+   "id": "fbd7b084-637e-3be1-8e49-30004403f703",
+   "name": "Course à Pied - Ronde du Tam",
+   "date": "2027-01-17",
+   "town": "Montady",
+   "department": "34",
+   "distances": [
+    10.5
+   ],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "5dbcf279-0805-3e07-860f-ad336049af08",
+   "name": "Course de rois #2",
+   "date": "2027-01-17",
+   "town": "Cusset",
+   "department": "03",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.teamlifetri.com/"
+  },
+  {
+   "id": "f3354ba4-bd4c-3afc-8803-0471bfc473e5",
+   "name": "Run & randonnée de Saint Vincent",
+   "date": "2027-01-17",
+   "town": "Vouvray",
+   "department": "37",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "8a905fd2-8350-34f0-80b0-7cf9c4e7f4f6",
+   "name": "Trail Beauzacois et marche",
+   "date": "2027-01-17",
+   "town": "Beauzac",
+   "department": "43",
+   "distances": [
+    8,
+    11,
+    24.5
+   ],
+   "trail": true,
+   "url": "https://www.chronopuces.fr/trail-beauzacois-2027"
+  },
+  {
+   "id": "5fcb1eec-10b3-34de-b804-4facfb9451ef",
+   "name": "Trail D2B - 20ème édition",
+   "date": "2027-01-17",
+   "town": "Le Touquet-Paris-Plage",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildes2baies.fr/"
+  },
+  {
+   "id": "52ab6c1a-2934-39ad-9a3a-ea636937374b",
+   "name": "Trail de la Vingeanne",
+   "date": "2027-01-17",
+   "town": "Aprey",
+   "department": "52",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "a61067a0-a42d-3f56-9027-8fc571fde433",
+   "name": "Les Foulées Stenaisiennes sataniques",
+   "date": "2027-01-23",
+   "town": "Stenay",
+   "department": "55",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://protiming.fr/events/8259-l"
+  },
+  {
+   "id": "d983782c-c429-3d6d-b17e-c83f693768f7",
+   "name": "Noz Trail des rois",
+   "date": "2027-01-23",
+   "town": "Grâces",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "1bfbe4d1-2b35-3568-baa3-f2a358a63e7c",
+   "name": "Trail de Pignan 2027",
+   "date": "2027-01-23",
+   "town": "Pignan",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildepignan.com/"
+  },
+  {
+   "id": "c6cd1576-47f1-39ae-9057-27ccd0005588",
+   "name": "Trail hivernal de la Grande Champagne",
+   "date": "2027-01-23",
+   "town": "Lignières-Ambleville",
+   "department": "16",
+   "distances": [
+    12,
+    20,
+    32
+   ],
+   "trail": true,
+   "url": "https://lhivernale2022.ikinoa.com/?fbclid=IwAR1_vXRjuooEqX49oqgDfDdiNQSYeLG1RiP9HTL740Jd8p-Yz76pgmixRFw"
+  },
+  {
+   "id": "65ad074e-f380-3ee8-a029-257f1f94ba7d",
+   "name": "Trail urbain \"la corrida du cloître\"",
+   "date": "2027-01-23",
+   "town": "Bellac",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.guidonbellachon.org/"
+  },
+  {
+   "id": "2e51e490-c4ac-3eb0-9530-6bcbd3641300",
+   "name": "UTLR Urban Trail La Rochelle",
+   "date": "2027-01-23",
+   "town": "La Rochelle",
+   "department": "17",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.utlr.fr/"
+  },
+  {
+   "id": "a63abad3-5290-31f4-a5ee-e969c51b0630",
+   "name": "La Foulée Tricastine 2027",
+   "date": "2027-01-24",
+   "town": "Saint-Paul-Trois-Châteaux",
+   "department": "26",
+   "distances": [
+    12,
+    15
+   ],
+   "trail": false,
+   "url": "http://www.courirlibreentricastin.net/"
+  },
+  {
+   "id": "38307993-2e36-3e2a-9951-ffbcdf0e19b7",
+   "name": "Les foulées de Saint-Divy",
+   "date": "2027-01-24",
+   "town": "Saint-Divy",
+   "department": "29",
+   "distances": [],
+   "trail": false,
+   "url": "https://foulees-saint-divy.com/"
+  },
+  {
+   "id": "16c7999c-b7c6-3504-8f6d-5794b1de7a60",
+   "name": "Les foulées souletines (marathon et course à pied)",
+   "date": "2027-01-24",
+   "town": "Mauléon-Licharre",
+   "department": "64",
+   "distances": [],
+   "trail": false,
+   "url": "https://pyreneeschrono.fr/evenement/foulees-souletines/"
+  },
+  {
+   "id": "cfa3fa04-fba2-3378-a8c5-8f4f3033b313",
+   "name": "Trail des Potiers",
+   "date": "2027-01-24",
+   "town": "La Chapelle-des-Pots",
+   "department": "17",
+   "distances": [
+    10,
+    21
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "45320487-8688-3ddd-9075-4474371e7aff",
+   "name": "La Corrida de l'ENSOA - 5ème édition",
+   "date": "2027-01-29",
+   "town": "Saint-Maixent-l'École",
+   "department": "79",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.helloasso.com/associations/crensoa/evenements/corrida-ensoa-2027"
+  },
+  {
+   "id": "9dd42b70-cbc3-3bd9-b2d1-9847f328fca7",
+   "name": "Les Courses du Lac Gelé",
+   "date": "2027-01-30",
+   "town": "Tignes",
+   "department": "73",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.tignes.net/agenda/evenements/course-du-lac-gele-de-tignes"
+  },
+  {
+   "id": "47c64996-7a1d-3085-8c55-3f836305e469",
+   "name": "Trail de la Cernay Blanche",
+   "date": "2027-01-30",
+   "town": "La Chaux",
+   "department": "25",
+   "distances": [],
+   "trail": true,
+   "url": "https://cernay.lachaux25.com/index.htm"
+  },
+  {
+   "id": "acb107b9-f4ef-32e9-b374-a45f91a45eb3",
+   "name": "Trail du Boivre",
+   "date": "2027-01-30",
+   "town": "Saint-Brevin-les-Pins",
+   "department": "44",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.acbse.fr/"
+  },
+  {
+   "id": "7e948c34-e154-3f23-95a8-9d35068baa5c",
+   "name": "Les Foulées du Mingot",
+   "date": "2027-01-31",
+   "town": "Cugand-la-Bernardière",
+   "department": "85",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.lesfouleesdumingot.fr/les-foulees-du-mingot"
+  },
+  {
+   "id": "6173d3eb-9df9-3189-b1d1-df2cb5a177d4",
+   "name": "Trail \"Le free go\"",
+   "date": "2027-01-31",
+   "town": "Sèvremoine",
+   "department": "49",
+   "distances": [],
+   "trail": true,
+   "url": "http://traildufreego.fr/"
+  },
+  {
+   "id": "c0104157-e71f-384c-9a55-d893d61fee1e",
+   "name": "Trail blanc des Vosges au Rouge Gazon",
+   "date": "2027-01-31",
+   "town": "Saint-Maurice-sur-Moselle",
+   "department": "88",
+   "distances": [
+    18
+   ],
+   "trail": true,
+   "url": "https://www.courirsurdeslegendes.fr/"
+  },
+  {
+   "id": "9ea4c7d6-b60d-3ed3-8b06-40cd9583e7ed",
+   "name": "Trail de la Galinette",
+   "date": "2027-01-31",
+   "town": "Cadolive",
+   "department": "13",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.traildelagalinette.com/"
+  },
+  {
+   "id": "f7c697f6-d2b5-3e78-b054-0c72b8b6cf2c",
+   "name": "Trail hivernal du Lévézou 2027",
+   "date": "2027-01-31",
+   "town": "Pont-de-Salars",
+   "department": "12",
+   "distances": [
+    14,
+    24
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "1ae91e9e-ae77-35ae-9767-9769364a8464",
+   "name": "Trail Off",
+   "date": "2027-01-31",
+   "town": "Quillan",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "a9a32737-51e7-307a-bc1e-43ec5118a1e2",
+   "name": "Course - Infinity Trail 3 ème édition",
+   "date": "2027-02-05",
+   "town": "Remoulins",
+   "department": "30",
+   "distances": [
+    6,
+    6.7
+   ],
+   "trail": true,
+   "url": "https://infinitytrail.fr/"
+  },
+  {
+   "id": "2777fa6f-98cf-3f80-94f5-d2cd4041b154",
+   "name": "Le trail de l'or vert",
+   "date": "2027-02-06",
+   "endDate": "2027-02-07",
+   "town": "Mouriès",
+   "department": "13",
+   "distances": [],
+   "trail": true,
+   "url": "https://kms.fr/v5/public/course/5252"
+  },
+  {
+   "id": "1a9d855d-1ff8-3096-b0c7-aa6076a63ee8",
+   "name": "Trail - Trail Glazig",
+   "date": "2027-02-06",
+   "endDate": "2027-02-07",
+   "town": "Plourhan",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.trail-glazig.com/"
+  },
+  {
+   "id": "3bb62a8f-224e-3bd2-9c7f-e1279cba68bb",
+   "name": "Trail Blanc du Grandvaux - 2ème édition",
+   "date": "2027-02-06",
+   "town": "Saint-Pierre",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/taktiksport-trailblancgrandvaux2026?currentPage=select-competition"
+  },
+  {
+   "id": "221f2e79-e58b-3cd9-ae17-dfdbc6a63e57",
+   "name": "Trail blanc la Bageschnell",
+   "date": "2027-02-06",
+   "town": "Sainte-Marie-aux-Mines",
+   "department": "68",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.trailduvaldargent.fr/"
+  },
+  {
+   "id": "ffa25933-83bc-3f1c-8330-f640f197ee2c",
+   "name": "Trail des Callunes",
+   "date": "2027-02-06",
+   "town": "Ban-de-Sapt",
+   "department": "88",
+   "distances": [
+    7,
+    13,
+    26
+   ],
+   "trail": true,
+   "url": "http://lesportif.com/"
+  },
+  {
+   "id": "243a5474-f2aa-3961-b8c8-9cb765d6c587",
+   "name": "Trail des Fontaines du Montat",
+   "date": "2027-02-06",
+   "endDate": "2027-02-07",
+   "town": "Le Montat",
+   "department": "46",
+   "distances": [
+    105
+   ],
+   "trail": true,
+   "url": "https://www.montathlon.com/"
+  },
+  {
+   "id": "21995d0f-fef6-30f2-a325-0517c6ea28ac",
+   "name": "Foulées des plaines 2027",
+   "date": "2027-02-07",
+   "town": "Le Teich",
+   "department": "33",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.comitedesfetesleteich.fr/foulees-des-plaines.html"
+  },
+  {
+   "id": "cf6c1602-29d3-38ef-926e-7305a83cce6c",
+   "name": "Foulées Solidaires",
+   "date": "2027-02-07",
+   "town": "Saint-Jean-d'Hermine",
+   "department": "85",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "db390cde-0e68-37ca-b148-2b67fed9b376",
+   "name": "Hendaia Trail",
+   "date": "2027-02-07",
+   "town": "Hendaye",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "d271518c-9022-3dcf-960d-1cc72f7a590f",
+   "name": "Trail de Badens",
+   "date": "2027-02-07",
+   "town": "Badens",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "38762aca-d06f-37f4-80a1-f12304d52442",
+   "name": "Trail de la Double",
+   "date": "2027-02-07",
+   "town": "Siorac-de-Ribérac",
+   "department": "24",
+   "distances": [
+    10,
+    20
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "ec17a683-01d1-314e-80fe-53436b30e991",
+   "name": "Trail de la Pierre du Loup",
+   "date": "2027-02-07",
+   "town": "Sauviat-sur-Vige",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/Aslbv87/?locale=fr_FR"
+  },
+  {
+   "id": "9c5d88a0-a892-3fda-ab25-d3a2f37d607e",
+   "name": "Trail de Trévarez 19e édition",
+   "date": "2027-02-07",
+   "town": "Châteauneuf-du-Faou",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/MilPatdelAulne"
+  },
+  {
+   "id": "c5be12fe-ba85-3232-9892-4246caa17e6a",
+   "name": "Trail du Phare",
+   "date": "2027-02-07",
+   "town": "Éclaron-Braucourt-Sainte-Livière",
+   "department": "52",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "8fb5f4dd-06de-3564-8eac-630acdf774d0",
+   "name": "13ème édition du Aymon trail",
+   "date": "2027-02-13",
+   "endDate": "2027-02-14",
+   "town": "Bogny-sur-Meuse",
+   "department": "08",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.aymontrail.com/"
+  },
+  {
+   "id": "eff26c27-4449-38c3-8acc-bd46e13ddacb",
+   "name": "Beaulieu Winter Trail",
+   "date": "2027-02-13",
+   "endDate": "2027-02-14",
+   "town": "Beaulieu-sous-la-Roche",
+   "department": "85",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.capnaturebeaulieu.com/bwt"
+  },
+  {
+   "id": "0111f3e8-a78f-3b84-99ff-208bcd9433f5",
+   "name": "Trail blanc du Tourmalet",
+   "date": "2027-02-13",
+   "town": "Bagnères-de-Bigorre",
+   "department": "65",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.outdoorfilmfestival-bagneres.com/"
+  },
+  {
+   "id": "c66a896d-53a7-3b4a-b378-5ef163594f3a",
+   "name": "Trail des Gorges du Cher",
+   "date": "2027-02-13",
+   "endDate": "2027-02-14",
+   "town": "Lavault-Sainte-Anne",
+   "department": "03",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "16208078-6772-3457-bd9f-f103e75ed17c",
+   "name": "Fresn'Urban Trail",
+   "date": "2027-02-14",
+   "town": "Fresnay-sur-Sarthe",
+   "department": "72",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.alpesmancellesathletisme.com/"
+  },
+  {
+   "id": "b9b5298f-e0cb-363b-96e4-c132843a70f5",
+   "name": "Rochebaron Trail",
+   "date": "2027-02-14",
+   "town": "Bas-en-Basset",
+   "department": "43",
+   "distances": [
+    8,
+    12,
+    26
+   ],
+   "trail": true,
+   "url": "https://www.chronopuces.fr/rochebaron-trail-2027"
+  },
+  {
+   "id": "039d3194-6420-37af-b5d4-3a1e4012c867",
+   "name": "Trail de la Côte Sauvage",
+   "date": "2027-02-14",
+   "town": "La Tremblade",
+   "department": "17",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.club-co17.com/"
+  },
+  {
+   "id": "c848eb44-b6bb-3780-b89f-6a3d9692270c",
+   "name": "Trail de Pommard",
+   "date": "2027-02-14",
+   "town": "Pommard",
+   "department": "21",
+   "distances": [],
+   "trail": true,
+   "url": "https://fr.milesrepublic.com/event/trail-de-pommard-951"
+  },
+  {
+   "id": "e84a6c68-2dee-3ea6-94cb-a1229b675224",
+   "name": "Trail des amoureux organisé par fruges active club",
+   "date": "2027-02-14",
+   "town": "Fruges",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.helloasso.com/associations/fruges-active-club"
+  },
+  {
+   "id": "a8c5abb9-c685-3310-b138-bd878d377b49",
+   "name": "Gaztelaia trail",
+   "date": "2027-02-20",
+   "town": "Chéraute",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://pyreneeschrono.fr/evenement/gaztelaia-trail/"
+  },
+  {
+   "id": "614ccdcd-e398-31ba-9943-4906127c5bee",
+   "name": "Chaptrail",
+   "date": "2027-02-21",
+   "town": "Bosdarros",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/chaptrail-2027?currentPage=select-competition"
+  },
+  {
+   "id": "66f95145-1f16-3ab7-86a4-a06a91c782ca",
+   "name": "Corrida de Givet",
+   "date": "2027-02-21",
+   "town": "Givet",
+   "department": "08",
+   "distances": [
+    10
+   ],
+   "trail": false,
+   "url": "https://www.ledossard.com/"
+  },
+  {
+   "id": "1770c7df-4b66-35f7-b96c-0e2484dd87e5",
+   "name": "Semi Marathon du Finistère 2027",
+   "date": "2027-02-21",
+   "town": "Camaret-sur-Mer",
+   "department": "29",
+   "distances": [
+    21.1
+   ],
+   "trail": false,
+   "url": "https://www.klikego.com/inscription/semi-marathon-du-finistere-2027/running-marche-nordique/1779989495415-1"
+  },
+  {
+   "id": "326a3c10-5795-3f8f-8573-91a88ab32167",
+   "name": "Trail hivernal de la Moselotte",
+   "date": "2027-02-21",
+   "town": "Cornimont",
+   "department": "88",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.couriraveclecohm.com/trail-hivernal-de-la-moselotte/"
+  },
+  {
+   "id": "68bf1e99-d5e9-3ed4-840b-2374109e1750",
+   "name": "Trail Les Collines du Diable",
+   "date": "2027-02-21",
+   "town": "Cahors",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://chrono-start.com/events/trail-des-collines-du-diable/"
+  },
+  {
+   "id": "64adebd8-738b-3fd8-974b-a3f2c8c24533",
+   "name": "Chibertrail",
+   "date": "2027-02-27",
+   "endDate": "2027-02-28",
+   "town": "Anglet",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://pb-organisation.com/"
+  },
+  {
+   "id": "f6998eb8-f7b6-332b-b27c-61d4f7ed26f3",
+   "name": "Trail nocturne des Alpes Mancelles #5",
+   "date": "2027-02-27",
+   "town": "Saint-Léonard-des-Bois",
+   "department": "72",
+   "distances": [],
+   "trail": true,
+   "url": "https://alencontrail.jimdofree.com/trail-nocturne-des-alpes-mancelles/"
+  },
+  {
+   "id": "eedee5e0-5bc3-3d70-95c5-e496f619b88f",
+   "name": "11° édition - Course Nature Via Agrippa",
+   "date": "2027-02-28",
+   "town": "Saint-Auvent",
+   "department": "87",
+   "distances": [],
+   "trail": false,
+   "url": "https://ca-via-agrippa.sportsregions.fr/evenements/2027/02/28/trail-de-la-via-agrippa-2027-2570228"
+  },
+  {
+   "id": "48397c29-abfc-3d6e-b8db-7267a41b4ea4",
+   "name": "19ème édition du Trail de l'Escalo",
+   "date": "2027-02-28",
+   "town": "L'Escale",
+   "department": "04",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildelescalo.fr/"
+  },
+  {
+   "id": "9ec1c120-6dae-3e2b-a6d2-526968fc82d4",
+   "name": "Course Pédestre \"Côtes de la Châtaigneraie\" à Cardaillac",
+   "date": "2027-02-28",
+   "town": "Cardaillac",
+   "department": "46",
+   "distances": [],
+   "trail": false,
+   "url": "https://cotesdelachataigneraie.fr/"
+  },
+  {
+   "id": "71277504-b6aa-3fa7-83ae-b722861dd417",
+   "name": "Trail de Glanum 2027",
+   "date": "2027-02-28",
+   "town": "Saint-Rémy-de-Provence",
+   "department": "13",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.acstremy.fr/"
+  },
+  {
+   "id": "3239bc4a-b19f-34eb-87c4-61062a82395a",
+   "name": "Trail de la foulée",
+   "date": "2027-02-28",
+   "town": "Vauvert",
+   "department": "30",
+   "distances": [],
+   "trail": true,
+   "url": "http://vauvert.com/"
+  },
+  {
+   "id": "cd74ee0d-b681-3e58-885b-40ec5816ebd8",
+   "name": "Trail de Ninaute 2027",
+   "date": "2027-02-28",
+   "town": "Limoux",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.aclimoux.com/"
+  },
+  {
+   "id": "2ba3a024-f7a8-3a9c-a499-b99fac497e4e",
+   "name": "Trail de Spézet",
+   "date": "2027-02-28",
+   "town": "Spézet",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "fb36b90a-5c6e-3fdf-8cfd-c6510e78f7ee",
+   "name": "Trail du Pic du Pal",
+   "date": "2027-02-28",
+   "town": "Sévérac d'Aveyron",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildupicdupal.fr/"
+  },
+  {
+   "id": "e3b1afc2-2586-301d-877c-074652662a40",
+   "name": "Trail La Pierrefittoise",
+   "date": "2027-02-28",
+   "town": "Pierrefitte-sur-Aire",
+   "department": "55",
+   "distances": [
+    10,
+    20
+   ],
+   "trail": true,
+   "url": "https://protiming.fr/events/8640-la-pierrefittoise"
+  },
+  {
+   "id": "ba995825-a95e-3960-81ee-efc71f4289b7",
+   "name": "Lactéco Trail",
+   "date": "2027-03-06",
+   "town": "Biscarrosse",
+   "department": "40",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.bo-athle.fr/"
+  },
+  {
+   "id": "99948c81-68fe-3bfc-b7de-fa1300bbbcac",
+   "name": "Saumurban Trail",
+   "date": "2027-03-06",
+   "endDate": "2027-03-07",
+   "town": "Saumur",
+   "department": "49",
+   "distances": [],
+   "trail": true,
+   "url": "http://saumurbantrail.com/"
+  },
+  {
+   "id": "72db37fe-356e-3bc0-af62-fac61129220b",
+   "name": "Trail 100 Km de Lozère",
+   "date": "2027-03-06",
+   "endDate": "2027-03-07",
+   "town": "Langogne",
+   "department": "48",
+   "distances": [
+    20,
+    50,
+    100
+   ],
+   "trail": true,
+   "url": "https://www.helloasso.com/associations/lozere-running-trail/evenements/100-km-de-lozere-1"
+  },
+  {
+   "id": "fce8628a-cf32-3a28-beff-5682b08e6c0c",
+   "name": "Trail des Hautes-Vosges",
+   "date": "2027-03-06",
+   "town": "Le Ménil",
+   "department": "88",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.cahm-athle.fr/"
+  },
+  {
+   "id": "e7f1a6be-ae28-38fd-88c9-5c03f40a0827",
+   "name": "2ème Trail du Chateau de La Gataudière",
+   "date": "2027-03-07",
+   "town": "Marennes-Hiers-Brouage",
+   "department": "17",
+   "distances": [
+    10,
+    21
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "b9766089-d085-3d51-8950-785f75e4b306",
+   "name": "ASG Trail 2027 · Trail nature de Goviller",
+   "date": "2027-03-07",
+   "town": "Goviller",
+   "department": "54",
+   "distances": [
+    6.6,
+    12.3,
+    19.5
+   ],
+   "trail": true,
+   "url": "https://asgtrail.fr/"
+  },
+  {
+   "id": "36f45769-a923-34d3-b5ac-c802a3c90ffb",
+   "name": "Ceven'Trail",
+   "date": "2027-03-07",
+   "town": "Le Vigan",
+   "department": "30",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "9de578b8-9ee0-3fbb-8584-0ae0782eef33",
+   "name": "Le Trail de la Maison du Comté",
+   "date": "2027-03-07",
+   "town": "Poligny",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://courses-pedestres-ejca.com/trail-de-la-maison-du-comte-2026-une-nouvelle-edition-a-noter/"
+  },
+  {
+   "id": "986f6499-20a7-321f-870c-440a3c66269c",
+   "name": "Le Trail du Dolmen",
+   "date": "2027-03-07",
+   "town": "Ambazac",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": "http://lesgodassesambazacoises.wordpress.com/"
+  },
+  {
+   "id": "d88a57b0-a130-3c30-a19e-a4ec3e1fcb35",
+   "name": "Les foulées Gigouzacoises",
+   "date": "2027-03-07",
+   "town": "Gigouzac",
+   "department": "46",
+   "distances": [],
+   "trail": false,
+   "url": "https://ac-gigouzac.over-blog.fr/"
+  },
+  {
+   "id": "26aeb482-805e-3340-9d84-13eec0088ea7",
+   "name": "Les Foulées Longevillaises",
+   "date": "2027-03-07",
+   "town": "Longeville-sur-Mer",
+   "department": "85",
+   "distances": [],
+   "trail": false,
+   "url": "http://www.le-sportif.com/"
+  },
+  {
+   "id": "5aba3753-9bc6-30c9-b74a-70fc46ba78c6",
+   "name": "Semi-marathon Cabourg Grand Large",
+   "date": "2027-03-07",
+   "town": "Cabourg",
+   "department": "14",
+   "distances": [
+    21.1
+   ],
+   "trail": false,
+   "url": "https://cabourg-grandlarge.fr/"
+  },
+  {
+   "id": "1b532a9f-c371-3f5b-b3b4-f6dd13975e98",
+   "name": "Trail Cloysien des 3 Rivières, 16e édition",
+   "date": "2027-03-07",
+   "town": "Cloyes-les-Trois-Rivières",
+   "department": "28",
+   "distances": [
+    10,
+    21
+   ],
+   "trail": true,
+   "url": "https://accloyes.com/tc3r/tc3r-accueil"
+  },
+  {
+   "id": "3fff8e6f-cb43-3821-827a-7558159b9d10",
+   "name": "Trail de la Pierre Sanglante",
+   "date": "2027-03-07",
+   "town": "Grane",
+   "department": "26",
+   "distances": [
+    13,
+    20
+   ],
+   "trail": true,
+   "url": "https://trailpierresanglante.fr/"
+  },
+  {
+   "id": "76934a2e-8de6-39bd-8f5c-2bf2d99c629b",
+   "name": "Trail des Châtaigniers",
+   "date": "2027-03-07",
+   "town": "Beynat",
+   "department": "19",
+   "distances": [],
+   "trail": true,
+   "url": "https://bnaturerunning.wixsite.com/accueil/le-trail-des-chataigniers"
+  },
+  {
+   "id": "790ac8ef-6923-39b1-95ee-f2b6b395399b",
+   "name": "TRAIL des MONTS DE GY",
+   "date": "2027-03-07",
+   "town": "Gy",
+   "department": "70",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildesmontsdegy.net/"
+  },
+  {
+   "id": "f89237b2-8bb4-3c4d-8360-144cfc6c8a9e",
+   "name": "Trail Grand Velay - 6ème édition",
+   "date": "2027-03-07",
+   "town": "Polignac",
+   "department": "43",
+   "distances": [],
+   "trail": true,
+   "url": "https://trailgrandvelay.fr/"
+  },
+  {
+   "id": "8d5d92b7-2a44-388c-a431-6c8923fc70f3",
+   "name": "La Corrida de Bréhand",
+   "date": "2027-03-13",
+   "town": "Bréhand",
+   "department": "22",
+   "distances": [],
+   "trail": false,
+   "url": "https://nextrun.fr/"
+  },
+  {
+   "id": "37a1fbc2-267f-3b41-bc7c-8eb02867f2ea",
+   "name": "Urban Trail de Trouville-sur-Mer — 4ᵉ édition",
+   "date": "2027-03-13",
+   "town": "Trouville-sur-Mer",
+   "department": "14",
+   "distances": [
+    5,
+    10,
+    30
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "dbc844f6-bb2e-3f09-8753-a30fe2279e35",
+   "name": "11ème édition La Ronde des Légendes / Course nature et trail",
+   "date": "2027-03-14",
+   "town": "Blond",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.guidonbellachon.org/"
+  },
+  {
+   "id": "2b44cf57-cd31-390d-bc7a-0e624cd9c96a",
+   "name": "15 km du Havre 2027",
+   "date": "2027-03-14",
+   "town": "Le Havre",
+   "department": "76",
+   "distances": [
+    15
+   ],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "2ac0e14e-67ac-321c-88ec-718fef7cb0ac",
+   "name": "5&10km du Satuc \"Records Pour Elles\"",
+   "date": "2027-03-14",
+   "town": "Toulouse",
+   "department": "31",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://chrono-start.com/events/5-et-10-km-du-satuc/"
+  },
+  {
+   "id": "e67494ed-aeca-3fc1-8ece-86225e6294e7",
+   "name": "6° Ekiden de Pau Bearn",
+   "date": "2027-03-14",
+   "town": "Pau",
+   "department": "64",
+   "distances": [],
+   "trail": false,
+   "url": "https://in.njuko.com/ekiden-pau-bearn-2027?currentPage=select-competition"
+  },
+  {
+   "id": "827a61ff-a847-381c-8f3f-22785bfb4df7",
+   "name": "Foulées Bletteranoises 2027",
+   "date": "2027-03-14",
+   "town": "Bletterans",
+   "department": "39",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "055213d4-ca00-3f58-8027-c0a91abc10cf",
+   "name": "L'Harcy Trail",
+   "date": "2027-03-14",
+   "town": "Harcy",
+   "department": "08",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.ledossard.com/"
+  },
+  {
+   "id": "f750ca7a-099f-3826-9bd7-b633b1f2ce6f",
+   "name": "Marathon International du Golfe de Saint-Tropez",
+   "date": "2027-03-14",
+   "town": "Rayol-Canadel-sur-Mer",
+   "department": "83",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "http://www.marathondugolfedesainttropez.com/"
+  },
+  {
+   "id": "718af26c-935c-3c41-9f31-33632ba0dfa9",
+   "name": "Semi-marathon de La Rochelle",
+   "date": "2027-03-14",
+   "town": "La Rochelle",
+   "department": "17",
+   "distances": [
+    21.1
+   ],
+   "trail": false,
+   "url": "http://aunisathletismelarochelleaytre.athle.com/"
+  },
+  {
+   "id": "993ed5ab-17ce-3b64-aea2-3614bdaf6082",
+   "name": "Trail de la Bouzanne",
+   "date": "2027-03-14",
+   "town": "Aigurande",
+   "department": "36",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.courir36.fr/"
+  },
+  {
+   "id": "e9e849b4-992a-3301-b2a9-83520ec22c09",
+   "name": "Trail de la Resclauze",
+   "date": "2027-03-14",
+   "town": "Gabian",
+   "department": "34",
+   "distances": [
+    10,
+    12,
+    21
+   ],
+   "trail": true,
+   "url": "https://www.ats-sport.com/"
+  },
+  {
+   "id": "45eeb29d-e474-3e50-9f6d-3425f89d2632",
+   "name": "Trail des costalats",
+   "date": "2027-03-14",
+   "town": "Mazères-Lezons",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/trail-des-costalats-2027?currentPage=select-competition"
+  },
+  {
+   "id": "4f87e6d3-dc43-3849-9a50-2213fdca695d",
+   "name": "Trail des mineurs",
+   "date": "2027-03-14",
+   "town": "Grenay",
+   "department": "62",
+   "distances": [
+    11,
+    16,
+    21
+   ],
+   "trail": true,
+   "url": "https://fr.milesrepublic.com/event/trail-des-mineurs-1176"
+  },
+  {
+   "id": "92ecc761-e19c-3c02-9c92-958005c00caa",
+   "name": "Trail des Moulins",
+   "date": "2027-03-14",
+   "town": "Plouvien",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/apeecoledesmoulinsplouvien/?locale=fr_FR"
+  },
+  {
+   "id": "5b74f73b-11c9-3481-b6ac-ad62c266dcde",
+   "name": "Hivernal Trail de Grand Brassac",
+   "date": "2027-03-20",
+   "endDate": "2027-03-21",
+   "town": "Grand-Brassac",
+   "department": "24",
+   "distances": [
+    13,
+    20
+   ],
+   "trail": true,
+   "url": "https://hivernaltrailgrandbrassac.fr/"
+  },
+  {
+   "id": "e148d340-7fd9-3695-bdc4-d442a60ddd78",
+   "name": "Marathon de Vichy Les Foulées Vichyssoises",
+   "date": "2027-03-20",
+   "endDate": "2027-03-21",
+   "town": "Bellerive-sur-Allier",
+   "department": "03",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://foulees-vichyssoises.com/"
+  },
+  {
+   "id": "3935c306-1d17-3e68-80e2-f6ad5221015c",
+   "name": "Marathon des Vins de la Côte Chalonnaise",
+   "date": "2027-03-20",
+   "endDate": "2027-03-21",
+   "town": "Givry",
+   "department": "71",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "http://marathondesvinsdelacotechalonnaise.fr/"
+  },
+  {
+   "id": "c3891e3f-c40a-3d9c-b002-f35b084c5111",
+   "name": "Mitikil'trail",
+   "date": "2027-03-20",
+   "town": "Moncayolle-Larrory-Mendibieu",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://pyreneeschrono.fr/evenement/mitikiltrail/"
+  },
+  {
+   "id": "b6919f00-827d-3631-86e4-6233754a11fb",
+   "name": "Trail de la Cité de Pierres à Montpellier-Le-Vieux",
+   "date": "2027-03-20",
+   "endDate": "2027-03-21",
+   "town": "Millau",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.lacitedepierres.com/fr-fr/billetterie"
+  },
+  {
+   "id": "cbd7a7ef-8a45-3e10-a03c-a1e1ac8a94f3",
+   "name": "Trail des 3 Chapelles",
+   "date": "2027-03-20",
+   "town": "Bains-sur-Oust",
+   "department": "35",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.klikego.com/inscription/trail-des-3-chapelles-2027/running-course-a-pied-marche-nordique/1384381705860-15"
+  },
+  {
+   "id": "c10a6be2-ed1a-315f-9df2-9863653958cc",
+   "name": "Trail des abeilles",
+   "date": "2027-03-20",
+   "town": "Saint-Faust",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/trail-des-abeilles-2027?currentPage=select-competition"
+  },
+  {
+   "id": "5e033fca-7f57-3c42-a66e-1b04a45cb2e6",
+   "name": "Trail du Cirque du Fer à Cheval",
+   "date": "2027-03-20",
+   "town": "Arbois",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://tcfc.fr/"
+  },
+  {
+   "id": "4b1be5b6-e2ea-3c8b-8675-89b51e5d1d8c",
+   "name": "Trail du Marensin",
+   "date": "2027-03-20",
+   "town": "Vielle-Saint-Girons",
+   "department": "40",
+   "distances": [],
+   "trail": true,
+   "url": "https://pyreneeschrono.fr/"
+  },
+  {
+   "id": "d7ee0fea-7548-3956-82a6-e0865bb5e75c",
+   "name": "10è Poyautrail",
+   "date": "2027-03-21",
+   "town": "Toucy",
+   "department": "89",
+   "distances": [],
+   "trail": true,
+   "url": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=220247"
+  },
+  {
+   "id": "188122d3-50b4-383c-a591-283be0b704d4",
+   "name": "Course à pied \"la Silencieuse\"",
+   "date": "2027-03-21",
+   "town": "Lons",
+   "department": "64",
+   "distances": [],
+   "trail": false,
+   "url": "https://in.njuko.com/la-silencieuse-2026?currentPage=select-competition"
+  },
+  {
+   "id": "48316b61-b33f-3fad-a28c-d20a25774f2d",
+   "name": "Course Nature",
+   "date": "2027-03-21",
+   "town": "Vallons-de-l'Erdre",
+   "department": "44",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "4a8b1900-0cd5-326c-afda-8a2fbf3bc335",
+   "name": "Courses et randonnée - Le Printemps de l'ACVR",
+   "date": "2027-03-21",
+   "town": "Villefranche-de-Rouergue",
+   "department": "12",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.finishers.com/course/le-printemps-de-l-acvr"
+  },
+  {
+   "id": "5762764b-6bfc-34ed-b85f-18d2be5ee849",
+   "name": "La course du Coeur",
+   "date": "2027-03-21",
+   "town": "Bourg-Saint-Maurice",
+   "department": "73",
+   "distances": [],
+   "trail": false,
+   "url": "https://lacourseducoeur.com/"
+  },
+  {
+   "id": "eb1fb054-b3f4-32e7-8225-1924ef1bacba",
+   "name": "Le Mans Urban Trail",
+   "date": "2027-03-21",
+   "town": "Le Mans",
+   "department": "72",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.lemansurbantrail.com/"
+  },
+  {
+   "id": "0d31fe04-09a3-3f57-b55a-f043a762dc43",
+   "name": "Le Trail Pouzaugeais",
+   "date": "2027-03-21",
+   "town": "Pouzauges",
+   "department": "85",
+   "distances": [],
+   "trail": true,
+   "url": "https://timepulsesports.com/calendrier/1088-trail-pouzaugeais"
+  },
+  {
+   "id": "7373eba2-894a-313f-a6ba-93feccd1317a",
+   "name": "Les 35èmes Foulées de Bussière-Poitevine",
+   "date": "2027-03-21",
+   "town": "Val-d'Oire-et-Gartempe",
+   "department": "87",
+   "distances": [],
+   "trail": false,
+   "url": "https://ok-time.fr/evenement/les-35emes-foulees-de-bussiere-poitevine-2027/"
+  },
+  {
+   "id": "adcf9582-fd7e-3438-a623-917f458e27eb",
+   "name": "Marathon du Printemps d'Arcachon",
+   "date": "2027-03-21",
+   "town": "Arcachon",
+   "department": "33",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://arcachon.com/marathon"
+  },
+  {
+   "id": "d37c4a4f-b192-3f4b-bce3-394c235d8966",
+   "name": "Trail de Cuers",
+   "date": "2027-03-21",
+   "town": "Cuers",
+   "department": "83",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.trailathlitudecuers.com/trail-de-cuers"
+  },
+  {
+   "id": "1ac1a2ff-66a9-3c92-aca2-89c438b1a9d5",
+   "name": "Trail de Lorette",
+   "date": "2027-03-21",
+   "town": "Le Quillio",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "2a47567d-d4e0-3390-8a98-d91f613bb278",
+   "name": "Trail des 3 combes à Montbrun",
+   "date": "2027-03-21",
+   "town": "Montbrun",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.finishers.com/course/trail-des-3-combes"
+  },
+  {
+   "id": "e3679900-86bc-3387-8528-4a4de119a1b7",
+   "name": "Trail des Aigles de Gouvieux",
+   "date": "2027-03-21",
+   "town": "Gouvieux",
+   "department": "60",
+   "distances": [],
+   "trail": true,
+   "url": "https://lesaiglesdegouvieux.fr/?fbclid=IwY2xjawPLZclleHRuA2FlbQIxMABicmlkETFac2NidTdEWFVTa2VpbEVNc3J0YwZhcHBfaWQPNTE0NzcxNTY5MjI4MDYxAAEebyrpjTaOhsB9r3peOgzM0c37vZFecsRWrUBiHFbzqNpcKAnx4YooSI_o9ZY_aem__8DoGgfj_CsJaRp_ZqgWCg"
+  },
+  {
+   "id": "0966e29f-822f-3897-8f0f-a1fde5089b6b",
+   "name": "Trail des foulées de Schirmeck",
+   "date": "2027-03-21",
+   "town": "Schirmeck",
+   "department": "67",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.le-repere.org/manifestations/"
+  },
+  {
+   "id": "2e41a90a-4214-361d-914b-1e0144d2af43",
+   "name": "Trail des terrils",
+   "date": "2027-03-21",
+   "town": "Loos-en-Gohelle",
+   "department": "62",
+   "distances": [
+    11,
+    19
+   ],
+   "trail": true,
+   "url": "http://lesfouleesdesecoles.e-monsite.com/"
+  },
+  {
+   "id": "86c69ceb-b587-3d47-ad02-d9d10f9a8ebf",
+   "name": "Trail des tranchées",
+   "date": "2027-03-21",
+   "town": "Verdun",
+   "department": "55",
+   "distances": [
+    14,
+    18,
+    32,
+    55
+   ],
+   "trail": true,
+   "url": "http://www.traildestranchees.com/"
+  },
+  {
+   "id": "25594474-f82e-3580-9cdc-223863e5bddc",
+   "name": "Trail du Viaduc",
+   "date": "2027-03-21",
+   "town": "Trégrom",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "http://trail-du-viaduc.adeorun.com/"
+  },
+  {
+   "id": "a805423f-f845-3715-9224-e6dd238e004b",
+   "name": "Vailhau'Trail",
+   "date": "2027-03-21",
+   "town": "Vailhauquès",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.vailhautrail.fr/"
+  },
+  {
+   "id": "ecb86f97-5b09-36a0-9ac1-c2b9540afb10",
+   "name": "Les Boucles Mauves - Trail côtier solidaire",
+   "date": "2027-03-27",
+   "town": "Perros-Guirec",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "82521ff3-efe8-3417-a5d6-84f472d2b204",
+   "name": "Trail de Mirmande",
+   "date": "2027-03-27",
+   "endDate": "2027-03-28",
+   "town": "Mirmande",
+   "department": "26",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "21ee84f8-80ac-3bbe-901d-587a8a126c39",
+   "name": "Trail des jonquilles",
+   "date": "2027-03-27",
+   "town": "Tence",
+   "department": "43",
+   "distances": [
+    10,
+    15,
+    24
+   ],
+   "trail": true,
+   "url": "http://www.chronospheres.fr/"
+  },
+  {
+   "id": "8971b961-bf03-379a-95fe-2f90e845c720",
+   "name": "Trail du Kreiz Breizh - TKB",
+   "date": "2027-03-27",
+   "town": "Pluméliau-Bieuzy",
+   "department": "56",
+   "distances": [],
+   "trail": true,
+   "url": "https://tkb.bzh/"
+  },
+  {
+   "id": "e52bbe72-88e5-37f9-813c-077b9bbd1815",
+   "name": "25ème Trail du Rouergue",
+   "date": "2027-03-28",
+   "town": "Morlhon-le-Haut",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.instagram.com/coureurs_de_fond_de_morlhon/"
+  },
+  {
+   "id": "1068de60-c6fb-3b12-987a-35158ea65434",
+   "name": "Marathon Trail Périgord Blanc",
+   "date": "2027-03-28",
+   "town": "Lisle",
+   "department": "24",
+   "distances": [
+    42
+   ],
+   "trail": true,
+   "url": "https://ok-time.fr/"
+  },
+  {
+   "id": "f4fa68c4-0491-3dc9-9464-71518e8f46ac",
+   "name": "Trail de l'Argent Double",
+   "date": "2027-03-28",
+   "town": "Caunes-Minervois",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": "http://groles-trotteurs.com/"
+  },
+  {
+   "id": "aa40074b-e047-35a2-9b56-b7ed4305dc08",
+   "name": "Trail'Versée de la Haute-Joux",
+   "date": "2027-03-28",
+   "town": "Doye",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://skiclubduplateaudenozeroy.com/"
+  },
+  {
+   "id": "6a6dc71b-0856-33d8-9f65-8e5f9e7a06e7",
+   "name": "Grand Trail des Cadourques",
+   "date": "2027-04-02",
+   "endDate": "2027-04-03",
+   "town": "Cahors",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/grand-trail-des-cadourques-2027?utm_source=chatgpt.com&currentPage=select-competition"
+  },
+  {
+   "id": "a2d4427b-9139-3eda-9616-ae25ddef43a8",
+   "name": "12ème édition des Foulées du Populaire et des Foulées Roses du Populaire",
+   "date": "2027-04-03",
+   "endDate": "2027-04-04",
+   "town": "Limoges",
+   "department": "87",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.fouleesdupopulaire.fr/"
+  },
+  {
+   "id": "3219deb2-1ed6-3bed-a4fa-d733a5d925e6",
+   "name": "Marathon de Cheverny",
+   "date": "2027-04-03",
+   "endDate": "2027-04-04",
+   "town": "Cheverny",
+   "department": "41",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "http://www.marathondecheverny.com/"
+  },
+  {
+   "id": "7b90c2c0-cd00-34f9-8f56-e32e39ad1c9c",
+   "name": "Pyrénées Vallées des Gaves Trail",
+   "date": "2027-04-03",
+   "town": "Agos-Vidalos",
+   "department": "65",
+   "distances": [
+    12,
+    25
+   ],
+   "trail": true,
+   "url": "https://www.pyreneesvalleesdesgavestrail.com/"
+  },
+  {
+   "id": "c0878ea0-0572-3437-ab0a-d9e7cad874b9",
+   "name": "Trail Causse et Buèges",
+   "date": "2027-04-03",
+   "town": "Saint-Jean-de-Buèges",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.coursecausseetbueges.com/"
+  },
+  {
+   "id": "0aaf2f45-7280-3c9d-91ee-bea892c2a0d2",
+   "name": "Trail des Mousses",
+   "date": "2027-04-03",
+   "town": "Fontgombault",
+   "department": "36",
+   "distances": [
+    5,
+    12,
+    23
+   ],
+   "trail": true,
+   "url": "https://traildesmousses.jimdofree.com/"
+  },
+  {
+   "id": "98bc29ed-820a-3c88-ae34-6b02fd1ee59d",
+   "name": "8ème Trail du Plateau",
+   "date": "2027-04-04",
+   "town": "Rocroi",
+   "department": "08",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "69f20dde-628b-36c4-a2f4-31e4b3332ac9",
+   "name": "ASICS Marathon de Paris",
+   "date": "2027-04-04",
+   "town": "Paris",
+   "department": "75",
+   "distances": [
+    5,
+    42.2
+   ],
+   "trail": false,
+   "url": "https://www.asicsmarathondeparis.com/fr"
+  },
+  {
+   "id": "b2bcf708-956c-3f98-814d-c571c05d6d06",
+   "name": "Bosca Trail",
+   "date": "2027-04-04",
+   "town": "Arbus",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/bosca-trail-2027?currentPage=select-competition"
+  },
+  {
+   "id": "73a7766e-b43d-31cc-aee2-b2a2c6fe472b",
+   "name": "Course Nature des Battages",
+   "date": "2027-04-04",
+   "town": "Montréverd",
+   "department": "85",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.espace-competition.com/index.php?module=inscription&comp=3137&fbclid=IwY2xjawPv5cFleHRuA2FlbQIxMABicmlkETB3MUJZemtiYmllaHNrTGJKc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHikQg6-uOIQzCTLO1tlrX"
+  },
+  {
+   "id": "666eb03b-8060-3a6b-93a3-89bd4f78147e",
+   "name": "La Trévousienne - Course à pied",
+   "date": "2027-04-04",
+   "town": "Trévou-Tréguignec",
+   "department": "22",
+   "distances": [],
+   "trail": false,
+   "url": "https://trevou-treguignec.bzh/"
+  },
+  {
+   "id": "9c2ff271-a2ae-33b4-9261-e98ad19dd55e",
+   "name": "Monts de Blond Nature Trail",
+   "date": "2027-04-04",
+   "town": "Cieux",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": "https://mdbn.fr/"
+  },
+  {
+   "id": "a8c1130c-ad1b-37c0-93f1-6fec9b96eae8",
+   "name": "Trail de l'Espérance",
+   "date": "2027-04-04",
+   "town": "Mesnil-en-Ouche",
+   "department": "27",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.normandiecourseapied.com/"
+  },
+  {
+   "id": "b3ea0726-684a-3d35-8eff-4542988ebc7a",
+   "name": "Trail de La Londe",
+   "date": "2027-04-04",
+   "town": "La Londe-les-Maures",
+   "department": "83",
+   "distances": [],
+   "trail": true,
+   "url": "https://trail-lalondelesmaures.fr/"
+  },
+  {
+   "id": "635f37d6-8376-36ef-8c2c-c60c1667c857",
+   "name": "Trail des 7 sources",
+   "date": "2027-04-04",
+   "town": "Lapeyre",
+   "department": "65",
+   "distances": [
+    6,
+    12,
+    21
+   ],
+   "trail": true,
+   "url": "http://pyreneeschrono.fr/"
+  },
+  {
+   "id": "2801d1c7-4925-301b-a168-d3a23e971f2f",
+   "name": "Trail des Braves - COMPLET",
+   "date": "2027-04-04",
+   "town": "Vimy",
+   "department": "62",
+   "distances": [
+    42
+   ],
+   "trail": true,
+   "url": "https://www.traildesbraves.fr/"
+  },
+  {
+   "id": "bb3194da-bd4c-3ba2-83fd-4fdc1c6ea91c",
+   "name": "Trail et randonnée de la Vallée de la Course",
+   "date": "2027-04-04",
+   "town": "Bezinghem",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildelavalleedelacourse.com/"
+  },
+  {
+   "id": "7e5f5eed-6776-335a-81f7-719255d67a49",
+   "name": "VeyziaTrail",
+   "date": "2027-04-04",
+   "town": "Oyonnax",
+   "department": "01",
+   "distances": [],
+   "trail": true,
+   "url": "https://veyziatrail.run/"
+  },
+  {
+   "id": "68b98eba-34f6-3d4b-b691-e151154deee2",
+   "name": "1ʳᵉ édition du trail pour nos pompiers",
+   "date": "2027-04-10",
+   "town": "Monteton",
+   "department": "47",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "0ad3b149-15ac-3883-87c9-e61f5c62ed8d",
+   "name": "Trail des Balcons d'Azur - XTerra 2027",
+   "date": "2027-04-10",
+   "endDate": "2027-04-11",
+   "town": "Mandelieu-la-Napoule",
+   "department": "06",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.xterraplanet.com/event/xterra-trails-des-balcons-dazur"
+  },
+  {
+   "id": "8390f760-689a-3b16-a15a-ff6f17f6a67e",
+   "name": "Trail du saint-joseph",
+   "date": "2027-04-10",
+   "town": "Sarras",
+   "department": "07",
+   "distances": [
+    7,
+    15,
+    25
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "a8f00a3f-00b6-3c0d-91a3-0e7831692632",
+   "name": "Trail du Wurzel",
+   "date": "2027-04-10",
+   "endDate": "2027-04-11",
+   "town": "Villé",
+   "department": "67",
+   "distances": [],
+   "trail": true,
+   "url": "http://trailduwurzel.fr/"
+  },
+  {
+   "id": "8d988de8-ac96-35a5-bc76-eb99e6f0600d",
+   "name": "Trail Pibeste Intégral",
+   "date": "2027-04-10",
+   "town": "Argelès-Gazost",
+   "department": "65",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.pibeste-integral.com/"
+  },
+  {
+   "id": "4717e06b-3ccc-3bbb-9696-3ef9cf170f06",
+   "name": "Course de Vayrac : le 10 km de la Rivière Espérance",
+   "date": "2027-04-11",
+   "town": "Vayrac",
+   "department": "46",
+   "distances": [
+    10
+   ],
+   "trail": false,
+   "url": "https://jorganize.fr/jlive/PAGE_admin_liste_manif_v5/bEwAAEKDOGQEAA"
+  },
+  {
+   "id": "9e021d1c-b9df-3b70-b5d1-d00fedd8f78c",
+   "name": "Les foulées de Montgeon 2027",
+   "date": "2027-04-11",
+   "town": "Le Havre",
+   "department": "76",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.facebook.com/esprit.sportif.14/?locale=fr_FR"
+  },
+  {
+   "id": "105a46c4-7ea4-344e-85bb-11775e8b66d8",
+   "name": "Marathon Poitiers Futuroscope",
+   "date": "2027-04-11",
+   "town": "Poitiers",
+   "department": "86",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://in.njuko.com/marathon-poitiers-futuroscope-20261749544909462?currentPage=select-competition"
+  },
+  {
+   "id": "dbffbc1d-f68d-362c-b6b3-3a2bdd0b547c",
+   "name": "Thur-Trail",
+   "date": "2027-04-11",
+   "town": "Mitzach",
+   "department": "68",
+   "distances": [],
+   "trail": true,
+   "url": "https://thur-trail.fr/"
+  },
+  {
+   "id": "df6a48eb-4879-3f40-a726-5102e8ebecf8",
+   "name": "Trail des Terroirs vosgiens et ses randos gourmandes",
+   "date": "2027-04-11",
+   "town": "Épinal",
+   "department": "88",
+   "distances": [],
+   "trail": true,
+   "url": "https://trailterroirsvosges.fr/"
+  },
+  {
+   "id": "59b2d011-b9ff-3462-9947-c865314009e4",
+   "name": "Trail du Lirou",
+   "date": "2027-04-11",
+   "town": "Les Matelles",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.3wsport.com/"
+  },
+  {
+   "id": "bc85dca7-7aeb-3705-a43c-2e5a0246d6df",
+   "name": "Trail Saint Roch",
+   "date": "2027-04-11",
+   "town": "Montolieu",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/p/Trail-saint-Roch-61570585427813/"
+  },
+  {
+   "id": "8bd544f6-a786-381d-9b42-eb1eecaeb60a",
+   "name": "Trails de la Ligne Rouge",
+   "date": "2027-04-11",
+   "town": "Thiescourt",
+   "department": "60",
+   "distances": [
+    10,
+    20,
+    43,
+    101
+   ],
+   "trail": true,
+   "url": "https://www.la-1418.com/"
+  },
+  {
+   "id": "124556b3-ecca-3f3c-aea7-4190856c9d18",
+   "name": "Urban Trail des Faluns",
+   "date": "2027-04-11",
+   "town": "Doué-en-Anjou",
+   "department": "49",
+   "distances": [
+    10,
+    23
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "246dc8ac-4392-31db-a465-28405197fcb1",
+   "name": "2 ème édition de la Luberun 2027 à La Bastide des Jourdans",
+   "date": "2027-04-17",
+   "town": "La Bastide-des-Jourdans",
+   "department": "84",
+   "distances": [],
+   "trail": false,
+   "url": "https://luberun.runexperience.org/"
+  },
+  {
+   "id": "05d3184c-92b7-3138-9e81-f101f37ae427",
+   "name": "l'Ulteam trail Eco",
+   "date": "2027-04-17",
+   "town": "Les Hautes-Rivières",
+   "department": "08",
+   "distances": [
+    12,
+    25
+   ],
+   "trail": true,
+   "url": "https://ledossard.com/"
+  },
+  {
+   "id": "e14a262b-75c0-39d5-a17f-d7fdd09ae62e",
+   "name": "Les Foulées Pompignacaises 2027",
+   "date": "2027-04-17",
+   "town": "Pompignac",
+   "department": "33",
+   "distances": [],
+   "trail": false,
+   "url": "https://lesfouleespompignacaises.fr/"
+  },
+  {
+   "id": "cc70ec9e-1402-3c6b-b1e1-c38a2d6e8323",
+   "name": "Trail - Ahargo lasterkaz trail",
+   "date": "2027-04-17",
+   "town": "Barcus",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "29f55044-4c26-39b6-9772-1f6fd0d00dbc",
+   "name": "Trail \"Les Entrailles du Baugeois\" à Baugé",
+   "date": "2027-04-17",
+   "town": "Baugé-en-Anjou",
+   "department": "49",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "e0b46b17-a600-3093-9c7c-c67c1cf497db",
+   "name": "Trail de l'Alaric",
+   "date": "2027-04-17",
+   "town": "Moux",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.marathonduboutenac.com/"
+  },
+  {
+   "id": "b7cee023-ac14-3b1c-96d6-15293548d463",
+   "name": "Trail du Bois d'Anglars",
+   "date": "2027-04-17",
+   "town": "Anglars-Juillac",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://allezvienstheo.fr/"
+  },
+  {
+   "id": "84bf965c-37d2-3e50-a7c5-dc0b6edbe87f",
+   "name": "Trail du chardon",
+   "date": "2027-04-17",
+   "town": "Angres",
+   "department": "62",
+   "distances": [
+    8,
+    10,
+    18,
+    19,
+    29,
+    45
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "4e0886e9-a8c4-3947-b0d7-db350a57490a",
+   "name": "Trail Trans Aubrac (20ème édition) à Saint Geniez d'Olt",
+   "date": "2027-04-17",
+   "town": "Saint Geniez d'Olt et d'Aubrac",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.action12.net/event/trans-aubrac"
+  },
+  {
+   "id": "1ad4d084-a08d-396c-9fd7-6d7aeb06369e",
+   "name": "Xtrail Commingeois",
+   "date": "2027-04-17",
+   "town": "Saint-Bertrand-de-Comminges",
+   "department": "31",
+   "distances": [
+    15,
+    25
+   ],
+   "trail": true,
+   "url": "https://pyreneeschrono.fr/evenement/xtrail-commingeois/"
+  },
+  {
+   "id": "9b3ba66d-4be3-31c0-9912-57bd55e9d512",
+   "name": "Tourellen Trail",
+   "date": "2027-04-18",
+   "town": "Landéda",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "3f209634-bd28-330d-86e8-f1e13cf0b7e4",
+   "name": "Trail du Granit - Bécon-les-Granits",
+   "date": "2027-04-18",
+   "town": "Bécon-les-Granits",
+   "department": "49",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "d64051d5-cbbb-37e6-baa2-c66f72c89801",
+   "name": "Trail du Manoir",
+   "date": "2027-04-18",
+   "town": "Blangy-sur-Bresle",
+   "department": "76",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "2bd5018e-bc19-36a1-90a6-465da4089439",
+   "name": "Trail du Moulin de la Mer",
+   "date": "2027-04-18",
+   "town": "Matignon",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "a51af264-6e14-3fc0-83cf-4616d6fc7667",
+   "name": "Trail Landes et Bruyères",
+   "date": "2027-04-23",
+   "endDate": "2027-04-25",
+   "town": "Erquy",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "https://landesetbruyeres.bzh/"
+  },
+  {
+   "id": "342fe9b0-0a98-3507-aaa6-df5a9c97f3ba",
+   "name": "Western Azuréenne - Course d'ultra-trail",
+   "date": "2027-04-23",
+   "endDate": "2027-04-25",
+   "town": "Grimaud",
+   "department": "83",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.western-azureenne.fr/"
+  },
+  {
+   "id": "7c6ebce3-9099-364f-9463-c484cff7fba3",
+   "name": "Fred'o trail",
+   "date": "2027-04-24",
+   "town": "Caugé",
+   "department": "27",
+   "distances": [],
+   "trail": true,
+   "url": "https://inscriptions.mpse.fr/fredo-trail"
+  },
+  {
+   "id": "497642cd-5c8c-33b5-8f61-4b4cc74c3275",
+   "name": "La Nocturne des Papes - Avignon Urban Trail",
+   "date": "2027-04-24",
+   "town": "Avignon",
+   "department": "84",
+   "distances": [],
+   "trail": true,
+   "url": "https://nocturnedespapes.wordpress.com/"
+  },
+  {
+   "id": "b190b0d4-69e3-35fe-a599-5b28294a5e86",
+   "name": "Les 10 km et 5 km de Marseille by ASPTT",
+   "date": "2027-04-24",
+   "endDate": "2027-04-25",
+   "town": "Marseille 2e Arrondissement",
+   "department": "13",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://10-km-de-marseille.asptt.com/"
+  },
+  {
+   "id": "25750868-8a30-3827-854f-24cfc15bcf84",
+   "name": "Montpellier Run Festival",
+   "date": "2027-04-24",
+   "endDate": "2027-04-25",
+   "town": "Montpellier",
+   "department": "34",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://montpellierrunfestival.fr/"
+  },
+  {
+   "id": "923af23d-a2fb-364f-874c-b327c69ca4e1",
+   "name": "Trail Millevaches Monédières",
+   "date": "2027-04-24",
+   "town": "Bugeat",
+   "department": "19",
+   "distances": [],
+   "trail": true,
+   "url": "https://mmrt.fr/"
+  },
+  {
+   "id": "faf81c5b-06bc-366c-ac01-862a59417d34",
+   "name": "15 km internationaux du Puy-en-Velay",
+   "date": "2027-04-25",
+   "town": "Le Puy-en-Velay",
+   "department": "43",
+   "distances": [
+    15
+   ],
+   "trail": false,
+   "url": "https://15kmdupuy.fr/"
+  },
+  {
+   "id": "2bed4be9-5fdd-3d12-80cf-230d5c14de10",
+   "name": "Les Foulées de la Brenne",
+   "date": "2027-04-25",
+   "town": "Reugny",
+   "department": "37",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "f16f6bc6-116c-3f2c-b49e-436c1f3d0aad",
+   "name": "Semi-marathon",
+   "date": "2027-04-25",
+   "town": "Thionville",
+   "department": "57",
+   "distances": [
+    10,
+    21.1
+   ],
+   "trail": false,
+   "url": "http://www.omsthionville.com/"
+  },
+  {
+   "id": "53d0ee95-607d-3237-9ebe-c78e7d65f7be",
+   "name": "Trail de l’Aqueduc",
+   "date": "2027-04-25",
+   "town": "Saint-Clément-de-Rivière",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.3wsport.com/"
+  },
+  {
+   "id": "d8a5716d-ace3-3dc8-a5e9-6c5da35a55c6",
+   "name": "Trail des Ducs et marche populaire de la Duchesse",
+   "date": "2027-04-25",
+   "town": "Bar-le-Duc",
+   "department": "55",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.amb55.fr/"
+  },
+  {
+   "id": "08bc5b7d-9a27-3e29-8a84-506b69f49432",
+   "name": "Trail des Gypaètes 19ème édition",
+   "date": "2027-04-25",
+   "town": "Argelès-Gazost",
+   "department": "65",
+   "distances": [
+    31
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "f6dc8399-a4b8-3d13-9ed5-1958cf9831d7",
+   "name": "Trail du Facteur à Maxou",
+   "date": "2027-04-25",
+   "town": "Maxou",
+   "department": "46",
+   "distances": [
+    9,
+    14,
+    23
+   ],
+   "trail": true,
+   "url": "https://chrono-start.com/events/trail-du-facteur/"
+  },
+  {
+   "id": "8592769b-2dcd-3288-b547-7343b9adf605",
+   "name": "Trail Quillan",
+   "date": "2027-04-25",
+   "town": "Quillan",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/TrailQuillan/"
+  },
+  {
+   "id": "b68238d0-cab0-32f9-aabc-e87bea1b20d6",
+   "name": "Les Foulées du Vignoble Martillacais - La Martillacaise",
+   "date": "2027-05-01",
+   "town": "Martillac",
+   "department": "33",
+   "distances": [],
+   "trail": false,
+   "url": "http://www.la-martillacaise.com/"
+  },
+  {
+   "id": "b9d30172-4da1-32ad-ba9f-8480d90f5b5b",
+   "name": "Miauletou Trail 2027",
+   "date": "2027-05-01",
+   "town": "Saint-Léonard-de-Noblat",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "b3eee1a5-a8e2-3f54-998e-7fbe4e2a73d3",
+   "name": "Trail",
+   "date": "2027-05-01",
+   "town": "Crouttes",
+   "department": "61",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "c54d09e7-5c67-33e8-9cca-0a73ddf1cf8e",
+   "name": "Trail du Mourtis",
+   "date": "2027-05-01",
+   "town": "Boutx",
+   "department": "31",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/Trail-du-Mourtis-641531099211678/"
+  },
+  {
+   "id": "b0f1d86d-6348-305d-ad3b-b1642bc996d9",
+   "name": "Trail de Haute Provence",
+   "date": "2027-05-05",
+   "endDate": "2027-05-09",
+   "town": "Forcalquier",
+   "department": "04",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/thpsummer2027?currentPage=select-competition"
+  },
+  {
+   "id": "1e0da9ef-fb61-3883-9c07-df59bc2d7cb5",
+   "name": "10ème trail de la passe pierre en baie de canche",
+   "date": "2027-05-06",
+   "town": "Le Touquet-Paris-Plage",
+   "department": "62",
+   "distances": [
+    9,
+    10,
+    20
+   ],
+   "trail": true,
+   "url": "https://www.abcanche.fr/"
+  },
+  {
+   "id": "e7f89929-23fb-35cb-bb13-0ea79bcb9e7f",
+   "name": "Trail running - Les lacets du Viaur",
+   "date": "2027-05-06",
+   "town": "Bor-et-Bar",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "b5e21335-e9ac-34b9-8808-fcff0215f028",
+   "name": "Euskal Trail",
+   "date": "2027-05-07",
+   "town": "Saint-Étienne-de-Baïgorry",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.euskalraid.com/"
+  },
+  {
+   "id": "bfb8e81a-2f08-3c62-a05e-b7ab9af2e820",
+   "name": "Trail de l'Angélus",
+   "date": "2027-05-07",
+   "endDate": "2027-05-08",
+   "town": "Cahors",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://chrono-start.com/events/angelus-trail/"
+  },
+  {
+   "id": "adda70d8-322f-399a-acba-570b57a46104",
+   "name": "Trail des Forts",
+   "date": "2027-05-07",
+   "endDate": "2027-05-09",
+   "town": "Besançon",
+   "department": "25",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildesforts.com/"
+  },
+  {
+   "id": "ec80ee3b-536b-3b3e-a3f5-9086e81af7a6",
+   "name": "Trail des Maures",
+   "date": "2027-05-07",
+   "endDate": "2027-05-09",
+   "town": "Collobrières",
+   "department": "83",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildesmaures.com/"
+  },
+  {
+   "id": "a80076df-cc67-3c59-ae4e-92d237206406",
+   "name": "Festa Trail",
+   "date": "2027-05-08",
+   "endDate": "2027-05-09",
+   "town": "Saint-Mathieu-de-Tréviers",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.festatrail.com/"
+  },
+  {
+   "id": "f3b23f61-4b21-322b-a5c6-d92e1f9cefb8",
+   "name": "Tarn Valley Trail",
+   "date": "2027-05-08",
+   "endDate": "2027-05-09",
+   "town": "Millau",
+   "department": "12",
+   "distances": [
+    18.3,
+    24.2,
+    43.7,
+    53.4,
+    102
+   ],
+   "trail": true,
+   "url": "https://www.tarnvalleytrail.com/"
+  },
+  {
+   "id": "0f66e903-25c3-32fe-ae6b-6f9d3d61c8c1",
+   "name": "Trail de Sazos",
+   "date": "2027-05-08",
+   "endDate": "2027-05-09",
+   "town": "Sazos",
+   "department": "65",
+   "distances": [
+    10,
+    20,
+    30
+   ],
+   "trail": true,
+   "url": "http://www.24htrail.run/"
+  },
+  {
+   "id": "1c20bc2e-4ee1-3400-85de-09d78a71668d",
+   "name": "Trail des eaux vives",
+   "date": "2027-05-08",
+   "town": "Marseille 11e Arrondissement",
+   "department": "13",
+   "distances": [],
+   "trail": true,
+   "url": "https://kms.fr/v5/public/course/5197"
+  },
+  {
+   "id": "c03d5577-911b-39ad-b1b5-e3a69e7f568b",
+   "name": "Trail de l'Améthyste",
+   "date": "2027-05-09",
+   "town": "Sauxillanges",
+   "department": "63",
+   "distances": [
+    12,
+    23,
+    37
+   ],
+   "trail": true,
+   "url": "http://www.traildelamethyste.com/"
+  },
+  {
+   "id": "b367fbc6-9484-31e4-a9f0-7647bce9da06",
+   "name": "Trail de la forêt d'Eu",
+   "date": "2027-05-09",
+   "town": "Saint-Pierre-en-Val",
+   "department": "76",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/traildelaforetdeu/"
+  },
+  {
+   "id": "d560e021-c9a0-3a80-b4d7-919b4ae65b5a",
+   "name": "Course semi nocturne La Mouzeillaise",
+   "date": "2027-05-14",
+   "town": "Mouzeil",
+   "department": "44",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "b862fe16-818b-36b1-baf6-fb753dfd5f66",
+   "name": "Marathon de la Bière au Coeur du Forez - 5ème édition",
+   "date": "2027-05-14",
+   "endDate": "2027-05-16",
+   "town": "Montbrison",
+   "department": "42",
+   "distances": [
+    8,
+    10,
+    15,
+    42.2
+   ],
+   "trail": false,
+   "url": "https://lemarathondelabiere.com/"
+  },
+  {
+   "id": "51de7b5c-b5eb-3f23-8ff0-0154e04c482b",
+   "name": "TRAIL DE LA BAROUSSE -15 éme Edition",
+   "date": "2027-05-14",
+   "endDate": "2027-05-16",
+   "town": "Mauléon-Barousse",
+   "department": "65",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildebarousse.com/"
+  },
+  {
+   "id": "cabe6ae8-12f0-3170-a51d-2746b4f70cee",
+   "name": "22ème Marathon des vins de Blaye",
+   "date": "2027-05-15",
+   "town": "Blaye",
+   "department": "33",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "http://www.marathondesvinsdeblaye.com/"
+  },
+  {
+   "id": "0923c5fd-1525-3ee5-830a-37ea30096d5e",
+   "name": "Ekiden de la Bastide",
+   "date": "2027-05-15",
+   "town": "Villefranche-de-Rouergue",
+   "department": "12",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.tickrace.com/courses/ekiden-de-la-bastide-villefranche-de-rouergue-2027"
+  },
+  {
+   "id": "a243321f-cd85-394f-bc49-4ba7f5c34a7a",
+   "name": "Lozère Trail",
+   "date": "2027-05-15",
+   "endDate": "2027-05-16",
+   "town": "Chanac",
+   "department": "48",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.lozeretrail.com/"
+  },
+  {
+   "id": "394ba024-6703-3176-a4d4-a80c3cba3142",
+   "name": "Marathon de la Loire",
+   "date": "2027-05-15",
+   "endDate": "2027-05-16",
+   "town": "Saumur",
+   "department": "49",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://www.marathon-loire.fr/"
+  },
+  {
+   "id": "9ac95141-9230-359f-8ea9-da0db9089f3d",
+   "name": "Marathon du Clair de Lune - Tour du Lac d'Annecy",
+   "date": "2027-05-15",
+   "endDate": "2027-05-16",
+   "town": "Doussard",
+   "department": "74",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "http://www.marathon-du-clair-de-lune.com/"
+  },
+  {
+   "id": "b4553a5e-99e9-30dd-85ca-9dcba91e53c4",
+   "name": "Marathon Var Provence Verte",
+   "date": "2027-05-15",
+   "endDate": "2027-05-16",
+   "town": "Brignoles",
+   "department": "83",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://marathon-var-provence-verte.com/"
+  },
+  {
+   "id": "4d05a195-1ff6-3343-a235-e9b6ea67bc6c",
+   "name": "Trail des Hautes Corbières",
+   "date": "2027-05-15",
+   "town": "Cucugnan",
+   "department": "11",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "3f69d430-6dda-3765-a595-bb09428db3e8",
+   "name": "Trail des pyramides noires",
+   "date": "2027-05-15",
+   "town": "Oignies",
+   "department": "62",
+   "distances": [
+    10,
+    23,
+    46,
+    60,
+    90,
+    125
+   ],
+   "trail": true,
+   "url": "http://www.traildespyramidesnoires.com/"
+  },
+  {
+   "id": "fee6e714-b263-3cdb-be5a-dd845d59b9cb",
+   "name": "Le Puy Urban Trail - 8ème édition",
+   "date": "2027-05-16",
+   "town": "Le Puy-en-Velay",
+   "department": "43",
+   "distances": [],
+   "trail": true,
+   "url": "https://lepuyurbantrail.fr/"
+  },
+  {
+   "id": "dd75b8dc-30c0-3b5a-9005-c1bed1f60f10",
+   "name": "Trail des Ebihens",
+   "date": "2027-05-16",
+   "town": "Saint-Jacut-de-la-Mer",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildesebihens.fr/"
+  },
+  {
+   "id": "35ab488b-0a27-309c-b8b7-5fdc79a50494",
+   "name": "Trail des embruns",
+   "date": "2027-05-16",
+   "town": "Trébeurden",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.pcpgb.fr/"
+  },
+  {
+   "id": "28d0d660-9a3d-3609-b346-33d4716728d5",
+   "name": "Urban trail",
+   "date": "2027-05-16",
+   "town": "Étoile-sur-Rhône",
+   "department": "26",
+   "distances": [
+    5,
+    12
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "48847d7f-9279-34b8-97c9-a938d628b9de",
+   "name": "1ere édition : Marathon des Saveurs Normandes",
+   "date": "2027-05-22",
+   "town": "Bagnoles de l'Orne Normandie",
+   "department": "61",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://marathondessaveursnormandes.fr/"
+  },
+  {
+   "id": "c5a6548e-a187-3860-84a6-371506b49734",
+   "name": "2ème édition Trail",
+   "date": "2027-05-22",
+   "town": "Agnac",
+   "department": "47",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "6495e431-b191-3ce3-b753-03e037215ebe",
+   "name": "Le saint-léo trail",
+   "date": "2027-05-22",
+   "town": "Saint-Léonard",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://saintleotrail.com/"
+  },
+  {
+   "id": "c5135a6c-d7a2-3b2e-98b0-f2fe6a573753",
+   "name": "Les Héritiers des 10km de Torcy-le-Petit",
+   "date": "2027-05-22",
+   "town": "Torcy-le-Petit",
+   "department": "76",
+   "distances": [
+    10
+   ],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "ec47da4b-87f5-331c-9496-4b11b8edefa8",
+   "name": "Trail \"La Douze\"",
+   "date": "2027-05-22",
+   "town": "Passy",
+   "department": "74",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.ladouze-trail.com/"
+  },
+  {
+   "id": "97caab7e-785c-32bc-93bc-aece96da9a04",
+   "name": "Val Foncine Trail",
+   "date": "2027-05-22",
+   "endDate": "2027-05-23",
+   "town": "Foncine-le-Haut",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.val-foncine-trail.fr/"
+  },
+  {
+   "id": "ba9d8fea-7213-3d33-9d7c-277b1ee758e2",
+   "name": "Ch'ti trail",
+   "date": "2027-05-23",
+   "town": "Vendin-le-Vieil",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.chtitrail.com/"
+  },
+  {
+   "id": "29c8d6d9-e558-3205-9cb6-52e1b246e37e",
+   "name": "Les Foulées Vouvrillonnes",
+   "date": "2027-05-23",
+   "town": "Vouvray",
+   "department": "37",
+   "distances": [],
+   "trail": false,
+   "url": "http://www.vouvrayanimation.com/"
+  },
+  {
+   "id": "34e777e9-7b04-3b0e-a946-770b56e61710",
+   "name": "Liberty color run",
+   "date": "2027-05-23",
+   "town": "Thionville",
+   "department": "57",
+   "distances": [
+    6.5
+   ],
+   "trail": false,
+   "url": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=226688"
+  },
+  {
+   "id": "5ecdce14-6bd8-3833-9570-00f08bf547a7",
+   "name": "Semi-Marathon",
+   "date": "2027-05-23",
+   "town": "Nieul-le-Virouil",
+   "department": "17",
+   "distances": [
+    10,
+    21.1
+   ],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "450c0ba2-f47b-3f35-b276-6879d00fc66c",
+   "name": "Trail de la Côte des Bar",
+   "date": "2027-05-23",
+   "town": "Bar-sur-Aube",
+   "department": "10",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "daa1a028-b3ec-357e-94d6-360caddc7a47",
+   "name": "Trail des Mines",
+   "date": "2027-05-23",
+   "town": "Chaillac",
+   "department": "36",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "5b4248a1-2259-3ddf-8813-700693bf7014",
+   "name": "Trail du Reculet",
+   "date": "2027-05-24",
+   "town": "Thoiry",
+   "department": "01",
+   "distances": [],
+   "trail": true,
+   "url": "http://trail-thoiry-reculet.fr/"
+  },
+  {
+   "id": "a43ea16c-bf6a-392c-862c-4e560bcf3996",
+   "name": "LHUT - Le Havre Urban Trail 2027",
+   "date": "2027-05-28",
+   "endDate": "2027-05-30",
+   "town": "Le Havre",
+   "department": "76",
+   "distances": [],
+   "trail": true,
+   "url": "http://lhut.fr/"
+  },
+  {
+   "id": "8ad801af-ef63-3711-8cb0-78d669a66a2b",
+   "name": "Course : Les 6h de Montmeyran",
+   "date": "2027-05-29",
+   "town": "Montmeyran",
+   "department": "26",
+   "distances": [],
+   "trail": false,
+   "url": "https://running-montmeyran.fr/6h-de-montmeyran?fbclid=IwY2xjawWUtzZleHRuA2FlbQIxMABwZG9mBWJyaWQRMFJNdkJHU0h6OFRFcTNiS2lzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf7UfuT2jFndodjwiwMmoNfo6gOzrx1qBEaPKYf-CucV-SsYoXBhOdJvVRI_A_aem_lP104vlrgxZQOW7-ECsxQg"
+  },
+  {
+   "id": "7f07350d-7b96-3361-940e-b0280bc5040c",
+   "name": "Les Trails du Conflent",
+   "date": "2027-05-29",
+   "endDate": "2027-05-30",
+   "town": "Prades",
+   "department": "66",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.facebook.com/lestrailsduconflent"
+  },
+  {
+   "id": "760b2303-594a-3ae9-b24b-a64064f2a0fd",
+   "name": "Marathon du vignoble d'Alsace",
+   "date": "2027-05-29",
+   "endDate": "2027-05-30",
+   "town": "Molsheim",
+   "department": "67",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "http://www.marathon-alsace.com/"
+  },
+  {
+   "id": "6b8e2ec1-0a8d-3fee-9d5a-185df5080327",
+   "name": "Stadium Run Experience",
+   "date": "2027-05-29",
+   "town": "Toulouse",
+   "department": "31",
+   "distances": [
+    5,
+    10
+   ],
+   "trail": false,
+   "url": "https://in.njuko.com/stadium-run-experience-2027?currentPage=select-competition&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac2S8_LbhmJ5FiNppp02q1cXMO-BtiL1xxX-PQxM5E7I"
+  },
+  {
+   "id": "bab4e67e-8593-304f-b450-4ab08eac3ca4",
+   "name": "Trail du Hautacam",
+   "date": "2027-05-29",
+   "town": "Beaucens",
+   "department": "65",
+   "distances": [
+    24,
+    45.8,
+    70
+   ],
+   "trail": true,
+   "url": "https://www.trails-hautacam.com/"
+  },
+  {
+   "id": "728a7c9d-4916-32e0-a68e-3f4d712553e2",
+   "name": "Trail Urbain Montélimar : édition 2027",
+   "date": "2027-05-29",
+   "town": "Montélimar",
+   "department": "26",
+   "distances": [],
+   "trail": true,
+   "url": "https://scap-montelimar.fr/"
+  },
+  {
+   "id": "03204ace-80a3-3f37-98d2-3df12d3e8ec1",
+   "name": "Marathon Loudéac Pontivy",
+   "date": "2027-05-30",
+   "town": "Loudéac",
+   "department": "22",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://marathon-loudeac-pontivy.bzh/"
+  },
+  {
+   "id": "cc305ea9-9d26-3686-b278-c27aea4bb4d0",
+   "name": "Trail de Rocamadour AOP",
+   "date": "2027-05-30",
+   "town": "Rocamadour",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://chrono-start.com/calendrier/"
+  },
+  {
+   "id": "41f33a7c-fab2-3931-89ec-86055738abe0",
+   "name": "Trail en Guirec 2027",
+   "date": "2027-05-30",
+   "town": "Perros-Guirec",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "http://granit-running-22-perros-guirec.blogspot.com/"
+  },
+  {
+   "id": "18e7e54f-0ce8-3e73-961c-88843d285ffe",
+   "name": "Trail Montan'Aspe",
+   "date": "2027-06-04",
+   "town": "Bedous",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.trail-montanaspe.com/"
+  },
+  {
+   "id": "65c3089f-c1b2-353b-b69f-21ba451fd7ad",
+   "name": "La Transju'Trail",
+   "date": "2027-06-05",
+   "endDate": "2027-06-06",
+   "town": "Les Rousses",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.latransju.com/"
+  },
+  {
+   "id": "9b7cfea2-a6b6-3992-a65a-f448bf9a8cc3",
+   "name": "Moutiers-au-Trail",
+   "date": "2027-06-05",
+   "town": "Moutiers-au-Perche",
+   "department": "61",
+   "distances": [],
+   "trail": true,
+   "url": "https://moutiersautrail.fr/"
+  },
+  {
+   "id": "b7d8f223-1bf2-3ece-b555-3519bfce67ea",
+   "name": "Ruzbou'Trail 12ème édition",
+   "date": "2027-06-05",
+   "town": "Plougasnou",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "d7024a7a-f3be-38ce-87f8-948ff864a4f1",
+   "name": "Trail du soleil couchant",
+   "date": "2027-06-05",
+   "town": "Villesèque",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://chrono-start.com/events/trail-du-soleil-couchant/"
+  },
+  {
+   "id": "14f906e9-ad87-3ef4-8ded-f60842732550",
+   "name": "Trails des Millefonts Valdeblore",
+   "date": "2027-06-05",
+   "endDate": "2027-06-06",
+   "town": "Valdeblore",
+   "department": "06",
+   "distances": [],
+   "trail": true,
+   "url": "https://trailsdesmillefonts.com/"
+  },
+  {
+   "id": "e571b72c-6c70-3a42-9aa4-8105e2990bae",
+   "name": "La BVB (Trail et randonnée pédestre)",
+   "date": "2027-06-06",
+   "town": "Brantôme en Périgord",
+   "department": "24",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "5ea291e5-4da2-3c50-8ee6-13088a496eeb",
+   "name": "Runbow (Color run)",
+   "date": "2027-06-06",
+   "town": "Bâgé-Dommartin",
+   "department": "01",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "84218bb6-4c9c-3a75-87b7-5b005c8b9525",
+   "name": "Trail - La Gi J'y monte",
+   "date": "2027-06-06",
+   "town": "Plateau d'Hauteville",
+   "department": "01",
+   "distances": [],
+   "trail": true,
+   "url": "https://uscb01.wixsite.com/lagijymonte"
+  },
+  {
+   "id": "d63b4132-33f7-334d-83ad-11c2be1e5f05",
+   "name": "Var Verdon Trail Canyon",
+   "date": "2027-06-06",
+   "town": "Aiguines",
+   "department": "83",
+   "distances": [],
+   "trail": true,
+   "url": "https://varverdontrailcanyon.fr/"
+  },
+  {
+   "id": "52425c56-c016-3776-ae19-27694099273b",
+   "name": "Trail de Sancerre : 14e édition",
+   "date": "2027-06-11",
+   "town": "Sancerre",
+   "department": "18",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.trail-de-sancerre.com/"
+  },
+  {
+   "id": "58ee55db-5596-3a2c-b8b5-6e294167a670",
+   "name": "Les foulées du loup",
+   "date": "2027-06-12",
+   "town": "Marckolsheim",
+   "department": "67",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.le-sportif.com/CalendarDetail/CalendarDetail.aspx?EventID=206759"
+  },
+  {
+   "id": "2cf94e83-65e3-34e7-af51-8225dbd9b6a8",
+   "name": "Trail du Lac d'Oô",
+   "date": "2027-06-12",
+   "town": "Oô",
+   "department": "31",
+   "distances": [
+    14,
+    24,
+    35
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "aabe8311-c40e-36a1-b8ef-2da09ad70d83",
+   "name": "Trail de la Hasel",
+   "date": "2027-06-13",
+   "town": "Oberhaslach",
+   "department": "67",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildelahasel.fr/"
+  },
+  {
+   "id": "370d134c-4cd9-3993-9c06-f2413076d107",
+   "name": "Trail de la Mozelle",
+   "date": "2027-06-13",
+   "town": "La Bruffière",
+   "department": "85",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.espace-competition.com/index.php?module=inscription&comp=3081&fbclid=IwY2xjawPv5UhleHRuA2FlbQIxMABicmlkETB3MUJZemtiYmllaHNrTGJKc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqupCux17XvVDUryE2rbU"
+  },
+  {
+   "id": "a796d07c-f804-3dce-bbd0-689b5932ed6f",
+   "name": "Trails Bozel - Mont Jovet : Marche",
+   "date": "2027-06-13",
+   "town": "Bozel",
+   "department": "73",
+   "distances": [
+    8,
+    9,
+    22,
+    30
+   ],
+   "trail": true,
+   "url": "https://www.sibotrails.com/evenement/trails-de-bozel/"
+  },
+  {
+   "id": "6aa8177f-30ea-3c85-8ffa-f277b490e316",
+   "name": "Trail du Saint-Jacques by UTMB®",
+   "date": "2027-06-18",
+   "endDate": "2027-06-20",
+   "town": "Le Puy-en-Velay",
+   "department": "43",
+   "distances": [],
+   "trail": true,
+   "url": "https://saint-jacques.utmb.world/fr"
+  },
+  {
+   "id": "f0e55ec6-17dd-3446-826b-18ce656f58fd",
+   "name": "Trails et Courses - Corrida de Langueux",
+   "date": "2027-06-18",
+   "endDate": "2027-06-19",
+   "town": "Langueux",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.corridadelangueux.com/"
+  },
+  {
+   "id": "4d3e4d94-0d77-3a7a-adc4-775e683a0f2f",
+   "name": "Relais trail des 3 Moulins 3x4 km",
+   "date": "2027-06-19",
+   "town": "Castelnau-Montratier",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.quercysportnature.fr/"
+  },
+  {
+   "id": "645946f1-0d60-3f58-8252-6a7ec1eab9c1",
+   "name": "Trail de la tour",
+   "date": "2027-06-19",
+   "town": "Anneyron",
+   "department": "26",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildelatour.fr/"
+  },
+  {
+   "id": "e4b23e6c-b925-30be-8370-ebbcf5c4e87c",
+   "name": "Trail du Mont d'Or",
+   "date": "2027-06-19",
+   "endDate": "2027-06-20",
+   "town": "Métabief",
+   "department": "25",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.trailmontdor.com/"
+  },
+  {
+   "id": "89090a12-9a67-3469-aaf3-4b659b48cdbc",
+   "name": "Trail semi-nocturne \"Les étoiles de Gimel\"",
+   "date": "2027-06-19",
+   "town": "Saint-Régis-du-Coin",
+   "department": "42",
+   "distances": [
+    9,
+    10,
+    16,
+    25
+   ],
+   "trail": true,
+   "url": "http://www.etoilesdegimel.fr/"
+  },
+  {
+   "id": "37b9a534-3698-33f4-8abc-11257ca1a4aa",
+   "name": "Course la Crémaillère",
+   "date": "2027-06-20",
+   "town": "Bagnères-de-Luchon",
+   "department": "31",
+   "distances": [
+    5.8
+   ],
+   "trail": false,
+   "url": "https://pyreneeschrono.fr/evenement/la-cremaillere/"
+  },
+  {
+   "id": "55247175-834a-3dcd-91e4-f8f24ff32e4e",
+   "name": "Trail et course nature - La montée du KAO",
+   "date": "2027-06-20",
+   "town": "La Jonchère-Saint-Maurice",
+   "department": "87",
+   "distances": [],
+   "trail": true,
+   "url": "http://lesgodassesambazacoises.fr/"
+  },
+  {
+   "id": "95c248a9-e797-3b46-ae9d-4f38ae057e66",
+   "name": "Marathon du Mont-Blanc",
+   "date": "2027-06-24",
+   "endDate": "2027-06-27",
+   "town": "Chamonix-Mont-Blanc",
+   "department": "74",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://www.marathonmontblanc.fr/"
+  },
+  {
+   "id": "712b9121-f2ea-316c-80a1-0c81653c03b5",
+   "name": "Les Foulées du Gois",
+   "date": "2027-06-26",
+   "town": "Beauvoir-sur-Mer",
+   "department": "85",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.lesfouleesdugois.com/"
+  },
+  {
+   "id": "651755ea-c02b-32a2-808f-fb6dbf81a5cf",
+   "name": "Grand Duc Trail de Chartreuse - 38ème édition",
+   "date": "2027-06-27",
+   "town": "Les Échelles",
+   "department": "73",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.grandduc.fr/"
+  },
+  {
+   "id": "1d344a51-0f97-30a1-877e-f8a26fe5b1c7",
+   "name": "Trail Polonia Run",
+   "date": "2027-06-27",
+   "town": "Oignies",
+   "department": "62",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.stolatpoloniarun.fr/"
+  },
+  {
+   "id": "1c395ef7-cee8-311d-959c-0cfcacda805e",
+   "name": "Course du Soleil",
+   "date": "2027-07-02",
+   "town": "La Londe-les-Maures",
+   "department": "83",
+   "distances": [],
+   "trail": false,
+   "url": "https://coursedusoleillalo.wixsite.com/course-du-soleil"
+  },
+  {
+   "id": "c10efe8f-3826-302f-9116-d83060847d9c",
+   "name": "Luchon Aneto Trail",
+   "date": "2027-07-02",
+   "endDate": "2027-07-04",
+   "town": "Bagnères-de-Luchon",
+   "department": "31",
+   "distances": [
+    10,
+    21,
+    42,
+    45,
+    65,
+    85
+   ],
+   "trail": true,
+   "url": "https://www.facebook.com/share/v/1CmRBGeQWA/?mibextid=wwXIfr"
+  },
+  {
+   "id": "3e66ebe8-4c0e-3f60-94da-6a8f18c2c6a0",
+   "name": "Grand trail des 2 Roches",
+   "date": "2027-07-03",
+   "town": "Charnay-lès-Mâcon",
+   "department": "71",
+   "distances": [],
+   "trail": true,
+   "url": "https://grandtrail2roches.com/"
+  },
+  {
+   "id": "a081a79f-a97b-3002-8e1c-dc36df46903b",
+   "name": "Le 10 km du château",
+   "date": "2027-07-03",
+   "town": "Sévérac d'Aveyron",
+   "department": "12",
+   "distances": [
+    10
+   ],
+   "trail": false,
+   "url": "https://le10kmduchateau.fr/"
+  },
+  {
+   "id": "9e258931-aabc-39e6-a93a-d5121c79c9c9",
+   "name": "Migoual - Concept Race - ( Trail Millau, Mont Aigoual, Millau)",
+   "date": "2027-07-03",
+   "town": "Millau",
+   "department": "12",
+   "distances": [
+    130
+   ],
+   "trail": true,
+   "url": "https://migoual.com/"
+  },
+  {
+   "id": "fdec42b8-8d45-3d9d-8c1b-60dd566077c2",
+   "name": "Trail du mur païen",
+   "date": "2027-07-03",
+   "town": "Saint-Nabor",
+   "department": "67",
+   "distances": [
+    5,
+    13,
+    21
+   ],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "faf282a3-72c6-3012-be13-1d7733794e75",
+   "name": "Trail : sur les traces de la Marmotte",
+   "date": "2027-07-04",
+   "town": "Saint Geniez d'Olt et d'Aubrac",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": "https://trailmarmotte.org/"
+  },
+  {
+   "id": "13222f12-cdab-3bb8-8135-e9afc54a5189",
+   "name": "Trail de La Rosière",
+   "date": "2027-07-04",
+   "town": "Montvalezan",
+   "department": "73",
+   "distances": [
+    15,
+    22,
+    40
+   ],
+   "trail": true,
+   "url": "http://www.traildelarosiere.com/"
+  },
+  {
+   "id": "db10e758-f4ba-398b-acf8-55330eb02b59",
+   "name": "Trail des Fleurs",
+   "date": "2027-07-10",
+   "town": "Barèges",
+   "department": "65",
+   "distances": [],
+   "trail": true,
+   "url": "https://traildesfleurs.wordpress.com/"
+  },
+  {
+   "id": "39d9169a-2e69-3b26-8a54-6a06bbdf2792",
+   "name": "Trail du Pays Welche",
+   "date": "2027-07-10",
+   "town": "Orbey",
+   "department": "68",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.traildupayswelche.org/"
+  },
+  {
+   "id": "a9e6d9a4-ffe9-3ce6-b328-c36bf09741bc",
+   "name": "Trail du Tour des Fiz® 2027",
+   "date": "2027-07-10",
+   "town": "Passy",
+   "department": "74",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.passy-mont-blanc.com/agenda/les-temps-forts/trail-du-tour-des-fiz/"
+  },
+  {
+   "id": "295d2e1d-350a-3f1e-89e3-4a35c3623257",
+   "name": "Oisans Trail Tour",
+   "date": "2027-07-15",
+   "endDate": "2027-07-18",
+   "town": "Oz",
+   "department": "38",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.oisanstrailtour.fr/"
+  },
+  {
+   "id": "d28ab751-c717-375f-b81d-4d463d7e7a7f",
+   "name": "Ultra tour des 4 Massifs by Kiprun",
+   "date": "2027-07-15",
+   "endDate": "2027-07-18",
+   "town": "Grenoble",
+   "department": "38",
+   "distances": [
+    180
+   ],
+   "trail": true,
+   "url": "http://ut4m.fr/"
+  },
+  {
+   "id": "8b9d0d0c-b9e7-340c-acb2-f7599b5bb27a",
+   "name": "Trail de l'UltrAriège",
+   "date": "2027-07-16",
+   "endDate": "2027-07-18",
+   "town": "Ax-les-Thermes",
+   "department": "09",
+   "distances": [],
+   "trail": true,
+   "url": "https://ultrariege.fr/"
+  },
+  {
+   "id": "b2303848-a368-3d8b-a052-87c9c8241484",
+   "name": "Trail Urbain de Thionville",
+   "date": "2027-07-18",
+   "town": "Thionville",
+   "department": "57",
+   "distances": [],
+   "trail": true,
+   "url": "http://www.omsthionville.com/"
+  },
+  {
+   "id": "14c71c1c-bc83-3473-8855-237fc7c09eb4",
+   "name": "Main'Erve Trail",
+   "date": "2027-07-20",
+   "town": "Saulges",
+   "department": "53",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "4c71a13a-9c65-3033-8e9f-d0395c23c8e3",
+   "name": "Trail des Gabizos",
+   "date": "2027-07-23",
+   "endDate": "2027-07-24",
+   "town": "Arrens-Marsous",
+   "department": "65",
+   "distances": [
+    5,
+    10,
+    20,
+    31
+   ],
+   "trail": true,
+   "url": "https://www.lesgabizos.com/"
+  },
+  {
+   "id": "ded94ae4-1473-3367-ad8b-c15dcce5ceb3",
+   "name": "44ème Course pédestre de la Bonette",
+   "date": "2027-07-25",
+   "town": "Saint-Étienne-de-Tinée",
+   "department": "06",
+   "distances": [
+    26
+   ],
+   "trail": false,
+   "url": "https://ascensioncimedelabonette.com/"
+  },
+  {
+   "id": "c557cbbc-2f47-3699-a2d9-edaa121c3214",
+   "name": "Millet Xtrail Courchevel",
+   "date": "2027-07-25",
+   "town": "Courchevel",
+   "department": "73",
+   "distances": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66
+   ],
+   "trail": true,
+   "url": "https://www.courchevelsportsoutdoor.com/evenements/11"
+  },
+  {
+   "id": "32f868b3-1d99-3246-96f7-5c99053b8583",
+   "name": "Trail des Combeaux",
+   "date": "2027-07-25",
+   "town": "Divajeu",
+   "department": "26",
+   "distances": [
+    7,
+    15,
+    22
+   ],
+   "trail": true,
+   "url": "https://www.le-sportif.com/calendrier/233465/trail-des-combeaux-2027-divajeu/trail-course-nature/"
+  },
+  {
+   "id": "d8bae2c5-96fc-3d90-87ba-07612714c33c",
+   "name": "Course pédestre - La Ronde Chabrillanaise",
+   "date": "2027-08-01",
+   "town": "Chabrillan",
+   "department": "26",
+   "distances": [
+    8,
+    14
+   ],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "2951fd80-5269-3399-95b2-d71f21def2ab",
+   "name": "Trail des étoiles filantes",
+   "date": "2027-08-06",
+   "town": "Murles",
+   "department": "34",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.3wsport.com/"
+  },
+  {
+   "id": "20f21163-3854-3f48-b80e-62ad2b15493c",
+   "name": "Müga trail",
+   "date": "2027-08-07",
+   "town": "Sainte-Engrâce",
+   "department": "64",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "3e8fc876-4b52-38ab-8fd5-152c052dee73",
+   "name": "Trail des Hauts-Forts Morzine Avoriaz",
+   "date": "2027-08-07",
+   "town": "Morzine",
+   "department": "74",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.traildeshautsforts.com/"
+  },
+  {
+   "id": "e4abf939-a205-39f3-aba1-5d84b1ee58b3",
+   "name": "Trail du Corbier - Domaine Les Sybelles® - 3e édition",
+   "date": "2027-08-07",
+   "endDate": "2027-08-08",
+   "town": "Villarembert",
+   "department": "73",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.trailducorbier.com/"
+  },
+  {
+   "id": "7c08d0ad-cb55-336f-be67-2544b9aa863c",
+   "name": "La Ronde des Bouscatiers",
+   "date": "2027-08-13",
+   "town": "Collobrières",
+   "department": "83",
+   "distances": [],
+   "trail": false,
+   "url": "https://traildesmaures.com/la-ronde-des-bouscatiers/"
+  },
+  {
+   "id": "9218a8e7-cd06-3e44-983d-6b2224a21d00",
+   "name": "Trail du Mézenc",
+   "date": "2027-08-15",
+   "town": "Les Estables",
+   "department": "43",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "1d7f791c-dff8-3724-86d6-09026bb6d1bf",
+   "name": "Le GouRunTrail : 1ère édition",
+   "date": "2027-08-29",
+   "town": "Gourin",
+   "department": "56",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "8222dce6-df0d-356c-913a-fef2f5ca3527",
+   "name": "Marathon et Semi Marathon des Oussaillès 2027",
+   "date": "2027-08-29",
+   "town": "Aulus-les-Bains",
+   "department": "09",
+   "distances": [
+    10,
+    21.1,
+    42.2
+   ],
+   "trail": false,
+   "url": "https://www.marathondesoussailles.fr/"
+  },
+  {
+   "id": "d5bda042-5d0e-3fae-8a41-f6b549e4219f",
+   "name": "Trail Diège et Collines, la course en Haute-Corrèze",
+   "date": "2027-08-29",
+   "town": "Ussel",
+   "department": "19",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.elanussel.fr/"
+  },
+  {
+   "id": "efe1b29b-44cf-3884-9125-ebfe1ee3ab23",
+   "name": "Trail du Chalam",
+   "date": "2027-09-05",
+   "town": "La Pesse",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://in.njuko.com/taktiksport-chalam2025?currentPage=select-competition"
+  },
+  {
+   "id": "e67a2ad6-1351-3190-a7b2-d12b75f9a096",
+   "name": "Ultra Montée de Superbagnères",
+   "date": "2027-09-05",
+   "town": "Bagnères-de-Luchon",
+   "department": "31",
+   "distances": [
+    5.8
+   ],
+   "trail": true,
+   "url": "https://endurance-evasion.fr/ums"
+  },
+  {
+   "id": "56efa988-4bcd-363a-ab02-814fe9e4104e",
+   "name": "Run & Fun du Giffre",
+   "date": "2027-09-10",
+   "endDate": "2027-09-12",
+   "town": "Samoëns",
+   "department": "74",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.run-fun-giffre.com/"
+  },
+  {
+   "id": "eb36eae3-a91b-306d-ab3d-249d887dbef9",
+   "name": "Trail Barèges - Pic du Midi - Barèges",
+   "date": "2027-09-11",
+   "town": "Barèges",
+   "department": "65",
+   "distances": [
+    26,
+    42
+   ],
+   "trail": true,
+   "url": "https://trailbareges-picdumidi-bareges.s2.membogo.com/fr/"
+  },
+  {
+   "id": "4a31e268-c67a-34cf-ad30-f3794d80c603",
+   "name": "Trail du Bocage Longeronnais",
+   "date": "2027-09-11",
+   "town": "Sèvremoine",
+   "department": "49",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.timepulse.fr/evenements/voir/2539/trail-du-bocage-longeronnais-le-longeron?fbclid=IwAR3KoVuAY8j80lKVOmZZrLqT8_7O2JAzkIw0gpB5C6whuk2bWWTEMUNxtNM"
+  },
+  {
+   "id": "78bb3196-25da-39f1-bd60-7b4f4141de96",
+   "name": "Courses et Randonnée Les Coteaux du Brézème",
+   "date": "2027-09-12",
+   "town": "Livron-sur-Drôme",
+   "department": "26",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.lesportif.com/"
+  },
+  {
+   "id": "527d9f36-15d5-37bc-8700-3a6057c6c550",
+   "name": "Trail de Saint-Bonnet-Tronçais",
+   "date": "2027-09-18",
+   "town": "Saint-Bonnet-Tronçais",
+   "department": "03",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "aebfa562-0798-3189-bea3-e585034e1638",
+   "name": "Trail des Moulinades",
+   "date": "2027-09-19",
+   "town": "Castelnau-Montratier",
+   "department": "46",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.quercysportnature.fr/programme.TDM"
+  },
+  {
+   "id": "761601f9-c0f5-3431-b378-fa9e71b517c0",
+   "name": "Ultra trail Grand Colombier 2027",
+   "date": "2027-09-24",
+   "endDate": "2027-09-26",
+   "town": "Culoz-Béon",
+   "department": "01",
+   "distances": [],
+   "trail": true,
+   "url": "https://lesintensessessions.com/"
+  },
+  {
+   "id": "eda021c3-4ab7-31f8-a913-57acbb44a8d1",
+   "name": "Semi-marathon : le Lion",
+   "date": "2027-09-25",
+   "endDate": "2027-09-26",
+   "town": "Belfort",
+   "department": "90",
+   "distances": [
+    21.1
+   ],
+   "trail": false,
+   "url": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=226709"
+  },
+  {
+   "id": "5b8aa37a-81dd-34e2-bafb-3019bcb66e99",
+   "name": "Course de la Châtaigne",
+   "date": "2027-10-02",
+   "town": "Collobrières",
+   "department": "83",
+   "distances": [
+    12
+   ],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "85385e3a-0d76-3564-837f-b855acc229ef",
+   "name": "Course féminine : Courir pour elle(s)",
+   "date": "2027-10-02",
+   "town": "La Londe-les-Maures",
+   "department": "83",
+   "distances": [],
+   "trail": false,
+   "url": "https://athleticlondais.wixsite.com/clublam"
+  },
+  {
+   "id": "5b1cb022-37d9-31d4-9d8f-54e641de7a1c",
+   "name": "Ekiden de Cahors - Course",
+   "date": "2027-10-02",
+   "town": "Cahors",
+   "department": "46",
+   "distances": [],
+   "trail": false,
+   "url": "https://chrono-start.com/events/ekiden-de-cahors/"
+  },
+  {
+   "id": "c086ef6a-0371-31d1-bfaa-2cf07619281e",
+   "name": "Trail des Cèpes",
+   "date": "2027-10-02",
+   "town": "Pont de Montvert - Sud Mont Lozère",
+   "department": "48",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
+   "id": "f055c3bd-7740-3823-b26b-3216c9eea9ac",
+   "name": "30 ème Semi-marathon de Beaufort-en-Vallée",
+   "date": "2027-10-03",
+   "town": "Beaufort-en-Anjou",
+   "department": "49",
+   "distances": [
+    21.1
+   ],
+   "trail": false,
+   "url": "https://esva.fr/"
+  },
+  {
+   "id": "aedcd59e-597c-33e4-8a0e-65881f3987da",
+   "name": "Trail de Najac",
+   "date": "2027-10-03",
+   "town": "Najac",
+   "department": "12",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.finishers.com/course/trail-de-najac"
+  },
+  {
+   "id": "21c5c418-529a-31fd-b421-5b078d79a7dc",
+   "name": "Trail des Hautes-Mynes",
+   "date": "2027-10-03",
+   "town": "Le Thillot",
+   "department": "88",
+   "distances": [
+    6,
+    14,
+    30
+   ],
+   "trail": true,
+   "url": "https://www.facebook.com/p/Trail-des-Hautes-Mynes-Massif-des-Vosges-61553632845715"
+  },
+  {
+   "id": "8bdc4ea0-b99e-38de-95fd-489dde989104",
+   "name": "Course nature - Le Défi des Vignes",
+   "date": "2027-10-16",
+   "town": "La Londe-les-Maures",
+   "department": "83",
+   "distances": [],
+   "trail": false,
+   "url": null
+  },
+  {
+   "id": "7969ce86-9103-33d2-93c4-ad5788bf7373",
+   "name": "Le Défi du Bédouret - Trail Hautacam",
+   "date": "2027-10-16",
+   "town": "Beaucens",
+   "department": "65",
+   "distances": [
+    10
+   ],
+   "trail": true,
+   "url": "https://www.trails-hautacam.com/"
+  },
+  {
+   "id": "5e5be777-88ec-34c2-a3c1-787b25645764",
+   "name": "Semi-Marathon de Portivechju 2026",
+   "date": "2027-10-18",
+   "town": "Porto-Vecchio",
+   "department": "20",
+   "distances": [
+    10,
+    21.1
+   ],
+   "trail": false,
+   "url": "https://semi-marathon.corsica/"
+  },
+  {
+   "id": "a59c7511-6b74-34ef-8d9d-b5bcdb0c2254",
+   "name": "Trail en Côte-Rôtie",
+   "date": "2027-10-23",
+   "town": "Ampuis",
+   "department": "69",
+   "distances": [],
+   "trail": true,
+   "url": "https://trailencoterotie.fr/"
+  },
+  {
+   "id": "917215a4-8935-39e4-8ad3-171f1d022c13",
+   "name": "Marathon des Alpes-Maritimes Nice-Cannes",
+   "date": "2027-11-07",
+   "town": "Nice",
+   "department": "06",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://www.marathon06.com/2026/"
+  },
+  {
+   "id": "40f93509-01b5-3529-abd2-fe9695e83471",
+   "name": "Trail Noct'Urbain d'Arbois",
+   "date": "2027-11-20",
+   "town": "Arbois",
+   "department": "39",
+   "distances": [],
+   "trail": true,
+   "url": "https://tcfc.fr/nocturbain/"
+  },
+  {
+   "id": "67e06fbb-50a2-3e80-ab28-59d80cb63165",
+   "name": "Course Nature du Bioparc",
+   "date": "2027-11-21",
+   "town": "Doué-en-Anjou",
+   "department": "49",
+   "distances": [],
+   "trail": false,
+   "url": "http://www.bioparc-zoo.fr/"
+  }
+ ]
+}
