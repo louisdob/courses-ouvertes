@@ -2,41 +2,9 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2026-12-26",
- "count": 371,
+ "updated": "2026-12-27",
+ "count": 367,
  "races": [
-  {
-   "id": "41b398a6-36d5-36bd-8e1d-d74c994453d5",
-   "name": "21ème Corrida des Tanneurs",
-   "date": "2026-12-26",
-   "town": "Boivre-la-Vallée",
-   "department": "86",
-   "distances": [],
-   "trail": false,
-   "url": "https://corrida-des-tanneurs-2026.onsinscrit.com/accueil.php"
-  },
-  {
-   "id": "e94df281-c48d-369f-a474-70ee10369ea2",
-   "name": "Corrida pédestre du vieux Boussac",
-   "date": "2026-12-26",
-   "town": "Boussac",
-   "department": "23",
-   "distances": [],
-   "trail": false,
-   "url": "http://www.courir36.fr/"
-  },
-  {
-   "id": "2b25c32f-46f0-3e56-8f22-67acce4544da",
-   "name": "Huot Corrida",
-   "date": "2026-12-26",
-   "town": "Saint-Mihiel",
-   "department": "55",
-   "distances": [
-    8
-   ],
-   "trail": false,
-   "url": "https://protiming.fr/events/8262-huot-corrida-de-saint-mihiel"
-  },
   {
    "id": "693490cc-6535-372c-bb1e-c4a08a2d178c",
    "name": "Corrida \"La Hayboise\"",
@@ -68,16 +36,6 @@
    "distances": [],
    "trail": false,
    "url": "https://www.klikego.com/inscription/corrida-de-naussannes-2026/running-course-a-pied/1637703991916-7"
-  },
-  {
-   "id": "d5c2503b-5be9-395a-be42-6d00f73fbf23",
-   "name": "Corrida de Vauzelles",
-   "date": "2026-12-27",
-   "town": "Varennes-Vauzelles",
-   "department": "58",
-   "distances": [],
-   "trail": false,
-   "url": "https://urls.fr/H3_kGi"
   },
   {
    "id": "664e7ad7-4f54-3b32-94ae-84d815e3d904",
@@ -3182,7 +3140,7 @@
    "department": "46",
    "distances": [],
    "trail": true,
-   "url": "https://chrono-start.com/calendrier/"
+   "url": "https://chrono-start.com/events/trail-du-rocamadour/"
   },
   {
    "id": "41f33a7c-fab2-3931-89ec-86055738abe0",
@@ -3558,7 +3516,7 @@
     130
    ],
    "trail": true,
-   "url": "https://migoual.com/"
+   "url": "https://asgc12.wixsite.com/migoual"
   },
   {
    "id": "fdec42b8-8d45-3d9d-8c1b-60dd566077c2",
