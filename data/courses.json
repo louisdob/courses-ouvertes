@@ -2,71 +2,9 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2026-12-27",
- "count": 367,
+ "updated": "2026-12-28",
+ "count": 362,
  "races": [
-  {
-   "id": "693490cc-6535-372c-bb1e-c4a08a2d178c",
-   "name": "Corrida \"La Hayboise\"",
-   "date": "2026-12-27",
-   "town": "Haybes",
-   "department": "08",
-   "distances": [
-    7.5
-   ],
-   "trail": false,
-   "url": "https://ledossard.com/"
-  },
-  {
-   "id": "c6e64954-954d-338a-8214-2d8bc32ff33c",
-   "name": "Corrida de Montluçon",
-   "date": "2026-12-27",
-   "town": "Montluçon",
-   "department": "03",
-   "distances": [],
-   "trail": false,
-   "url": "https://sportips.fr/inscription/MONTLU26"
-  },
-  {
-   "id": "76a03eac-ebd6-36af-bc0f-51eb81d5b6f6",
-   "name": "Corrida de Naussannes",
-   "date": "2026-12-27",
-   "town": "Naussannes",
-   "department": "24",
-   "distances": [],
-   "trail": false,
-   "url": "https://www.klikego.com/inscription/corrida-de-naussannes-2026/running-course-a-pied/1637703991916-7"
-  },
-  {
-   "id": "664e7ad7-4f54-3b32-94ae-84d815e3d904",
-   "name": "Course - Corrida Jean Ritzenthaler",
-   "date": "2026-12-27",
-   "town": "Kaysersberg Vignoble",
-   "department": "68",
-   "distances": [],
-   "trail": false,
-   "url": "http://csl-neuf-brisach-athletisme.fr/"
-  },
-  {
-   "id": "3f84180e-4089-3916-8ddc-56f73f042391",
-   "name": "La corrida de Saint-Paul de Vence",
-   "date": "2026-12-27",
-   "town": "Saint-Paul-de-Vence",
-   "department": "06",
-   "distances": [],
-   "trail": false,
-   "url": "https://la-corrida-de-saint-paul-de-vence.fr/"
-  },
-  {
-   "id": "2b2f699d-e5b4-3e12-8ad4-c9e0afc9fa97",
-   "name": "Urban Trail des Lumières",
-   "date": "2026-12-27",
-   "town": "Saint-Pol-de-Léon",
-   "department": "29",
-   "distances": [],
-   "trail": true,
-   "url": null
-  },
   {
    "id": "af9df27b-47e5-3bc9-b4f0-8d058ba3b14f",
    "name": "Corrida des Étoiles",
@@ -473,7 +411,7 @@
    "department": "34",
    "distances": [],
    "trail": true,
-   "url": "https://www.traildepignan.com/"
+   "url": "https://ats-sport.com/epreuve.php?id_epreuve=9619&course=trail-de-pignan"
   },
   {
    "id": "c6cd1576-47f1-39ae-9057-27ccd0005588",
@@ -1314,6 +1252,16 @@
    ],
    "trail": true,
    "url": null
+  },
+  {
+   "id": "7a88de4c-f2a0-3960-92e5-22016a89fbb6",
+   "name": "Urban Trail Portois semi-nocturne",
+   "date": "2027-03-13",
+   "town": "Portes-lès-Valence",
+   "department": "26",
+   "distances": [],
+   "trail": true,
+   "url": "https://urbantrailportois.blogspot.com/"
   },
   {
    "id": "dbc844f6-bb2e-3f09-8753-a30fe2279e35",
