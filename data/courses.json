@@ -2,7 +2,7 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "count": 362,
  "races": [
   {
@@ -411,7 +411,7 @@
    "department": "34",
    "distances": [],
    "trail": true,
-   "url": "https://ats-sport.com/epreuve.php?id_epreuve=9619&course=trail-de-pignan"
+   "url": "https://www.traildepignan.com/"
   },
   {
    "id": "c6cd1576-47f1-39ae-9057-27ccd0005588",
@@ -3464,7 +3464,7 @@
     130
    ],
    "trail": true,
-   "url": "https://asgc12.wixsite.com/migoual"
+   "url": "https://migoual.com/"
   },
   {
    "id": "fdec42b8-8d45-3d9d-8c1b-60dd566077c2",
