@@ -2,8 +2,8 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2026-12-29",
- "count": 362,
+ "updated": "2026-12-30",
+ "count": 364,
  "races": [
   {
    "id": "af9df27b-47e5-3bc9-b4f0-8d058ba3b14f",
@@ -1838,6 +1838,19 @@
    "url": "https://www.pyreneesvalleesdesgavestrail.com/"
   },
   {
+   "id": "48ebb209-0651-3bc2-88a5-d52554a2397f",
+   "name": "Semi Marathon de Bourg-lès-Valence",
+   "date": "2027-04-03",
+   "endDate": "2027-04-04",
+   "town": "Bourg-lès-Valence",
+   "department": "26",
+   "distances": [
+    21.1
+   ],
+   "trail": false,
+   "url": "https://semi-marathon-bourg-les-valence.fr/"
+  },
+  {
    "id": "c0878ea0-0572-3437-ab0a-d9e7cad874b9",
    "name": "Trail Causse et Buèges",
    "date": "2027-04-03",
@@ -2513,6 +2526,20 @@
    "url": "https://www.facebook.com/Trail-du-Mourtis-641531099211678/"
   },
   {
+   "id": "035674ad-8f42-3373-a02d-f3a7bf7b386f",
+   "name": "La Belledotrail",
+   "date": "2027-05-02",
+   "town": "Blénod-lès-Pont-à-Mousson",
+   "department": "54",
+   "distances": [
+    12,
+    21,
+    31
+   ],
+   "trail": true,
+   "url": "https://www.acob-trailathle.com/"
+  },
+  {
    "id": "b0f1d86d-6348-305d-ad3b-b1642bc996d9",
    "name": "Trail de Haute Provence",
    "date": "2027-05-05",
@@ -3088,7 +3115,7 @@
    "department": "46",
    "distances": [],
    "trail": true,
-   "url": "https://chrono-start.com/events/trail-du-rocamadour/"
+   "url": "https://chrono-start.com/calendrier/"
   },
   {
    "id": "41f33a7c-fab2-3931-89ec-86055738abe0",
