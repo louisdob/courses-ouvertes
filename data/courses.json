@@ -2,29 +2,9 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2026-12-30",
- "count": 364,
+ "updated": "2026-12-31",
+ "count": 365,
  "races": [
-  {
-   "id": "af9df27b-47e5-3bc9-b4f0-8d058ba3b14f",
-   "name": "Corrida des Étoiles",
-   "date": "2026-12-30",
-   "town": "Rochechouart",
-   "department": "87",
-   "distances": [],
-   "trail": false,
-   "url": "https://www.klikego.com/inscription/la-corrida-des-etoiles-2026/course-a-pied-running/1761079181557-3"
-  },
-  {
-   "id": "b2046aed-c908-34e1-a67e-8a1410cdad6c",
-   "name": "La Corrida Dinannaise",
-   "date": "2026-12-30",
-   "town": "Dinan",
-   "department": "22",
-   "distances": [],
-   "trail": false,
-   "url": "https://rance-jogging.com/la-corrida-dinnaise"
-  },
   {
    "id": "2f171708-fee7-370e-8250-1c9124783048",
    "name": "Corrida de la Saint-Sylvestre",
@@ -46,6 +26,16 @@
    ],
    "trail": false,
    "url": "https://saintesathletisme.fr/"
+  },
+  {
+   "id": "418a719a-d86f-3a69-9b64-5d491c34b515",
+   "name": "Corrida d'Arnage",
+   "date": "2027-01-03",
+   "town": "Arnage",
+   "department": "72",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.arnagecorrida.com/"
   },
   {
    "id": "9d9e443e-92f5-3478-b1d3-97e0ed7751db",
@@ -1200,6 +1190,16 @@
    "url": "https://trailpierresanglante.fr/"
   },
   {
+   "id": "70cfaa1c-22e9-3323-bff0-228433b4c0eb",
+   "name": "Trail des 3 étangs",
+   "date": "2027-03-07",
+   "town": "Val-d'Arguenon",
+   "department": "22",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
    "id": "76934a2e-8de6-39bd-8f5c-2bf2d99c629b",
    "name": "Trail des Châtaigniers",
    "date": "2027-03-07",
@@ -2259,7 +2259,7 @@
    "department": "12",
    "distances": [],
    "trail": true,
-   "url": "https://www.action12.net/event/trans-aubrac"
+   "url": "https://www.action12.fr/"
   },
   {
    "id": "1ad4d084-a08d-396c-9fd7-6d7aeb06369e",
@@ -2829,6 +2829,19 @@
    ],
    "trail": true,
    "url": "http://www.traildespyramidesnoires.com/"
+  },
+  {
+   "id": "52ccd7e6-2cea-387d-8531-f7cf49626c39",
+   "name": "1re édition du Trail de l'Alagnon",
+   "date": "2027-05-16",
+   "town": "Lempdes-sur-Allagnon",
+   "department": "43",
+   "distances": [
+    17,
+    27
+   ],
+   "trail": true,
+   "url": "https://traildelalagnon.netlify.app/"
   },
   {
    "id": "fee6e714-b263-3cdb-be5a-dd845d59b9cb",
