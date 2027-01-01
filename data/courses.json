@@ -2,31 +2,9 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2026-12-31",
- "count": 365,
+ "updated": "2027-01-01",
+ "count": 380,
  "races": [
-  {
-   "id": "2f171708-fee7-370e-8250-1c9124783048",
-   "name": "Corrida de la Saint-Sylvestre",
-   "date": "2026-12-31",
-   "town": "Herserange",
-   "department": "54",
-   "distances": [],
-   "trail": false,
-   "url": null
-  },
-  {
-   "id": "9b89bc11-20b6-3b48-afbb-2465531e4643",
-   "name": "Noël saintais - Corrida de la Saint-Sylvestre",
-   "date": "2026-12-31",
-   "town": "Saintes",
-   "department": "17",
-   "distances": [
-    6.2
-   ],
-   "trail": false,
-   "url": "https://saintesathletisme.fr/"
-  },
   {
    "id": "418a719a-d86f-3a69-9b64-5d491c34b515",
    "name": "Corrida d'Arnage",
@@ -861,6 +839,26 @@
    "url": "https://pyreneeschrono.fr/evenement/gaztelaia-trail/"
   },
   {
+   "id": "760aa5ff-e1d1-3d0b-93f7-d7e9c6b8b64e",
+   "name": "Néa City Trail",
+   "date": "2027-02-20",
+   "town": "Nouméa",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.proevents.nc/evenements/citytrail"
+  },
+  {
+   "id": "b0fe7fb9-b72f-3bf2-8129-c802b1052d96",
+   "name": "Trail Pro Tour",
+   "date": "2027-02-20",
+   "town": "Nouméa",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
+  },
+  {
    "id": "614ccdcd-e398-31ba-9943-4906127c5bee",
    "name": "Chaptrail",
    "date": "2027-02-21",
@@ -1122,16 +1120,6 @@
    "url": "https://courses-pedestres-ejca.com/trail-de-la-maison-du-comte-2026-une-nouvelle-edition-a-noter/"
   },
   {
-   "id": "986f6499-20a7-321f-870c-440a3c66269c",
-   "name": "Le Trail du Dolmen",
-   "date": "2027-03-07",
-   "town": "Ambazac",
-   "department": "87",
-   "distances": [],
-   "trail": true,
-   "url": "http://lesgodassesambazacoises.wordpress.com/"
-  },
-  {
    "id": "d88a57b0-a130-3c30-a19e-a4ec3e1fcb35",
    "name": "Les foulées Gigouzacoises",
    "date": "2027-03-07",
@@ -1307,6 +1295,20 @@
    "distances": [],
    "trail": false,
    "url": "https://in.njuko.com/ekiden-pau-bearn-2027?currentPage=select-competition"
+  },
+  {
+   "id": "cc839ad6-149d-3fae-9610-be354db8fe15",
+   "name": "DMBA Trail",
+   "date": "2027-03-14",
+   "town": "Dumbéa",
+   "department": "988",
+   "distances": [
+    9,
+    14,
+    27
+   ],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
   },
   {
    "id": "827a61ff-a847-381c-8f3f-22785bfb4df7",
@@ -1938,6 +1940,16 @@
    "url": "https://mdbn.fr/"
   },
   {
+   "id": "96f9b02a-103c-3fe4-9342-75fea739d3d2",
+   "name": "RAID LA PISTE TRAIL du plateau de dogny",
+   "date": "2027-04-04",
+   "town": "Sarraméa",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
    "id": "a8c1130c-ad1b-37c0-93f1-6fec9b96eae8",
    "name": "Trail de l'Espérance",
    "date": "2027-04-04",
@@ -2012,6 +2024,16 @@
    "distances": [],
    "trail": true,
    "url": null
+  },
+  {
+   "id": "5e56b4a4-0067-3842-8c82-8c4039ce1749",
+   "name": "OCEF Full Moon Trail",
+   "date": "2027-04-10",
+   "town": "La Foa",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://challenge-org.nc/evenements/_/ocef-full-moon-trail-2026/"
   },
   {
    "id": "0ad3b149-15ac-3883-87c9-e61f5c62ed8d",
@@ -2172,6 +2194,17 @@
    "url": "https://luberun.runexperience.org/"
   },
   {
+   "id": "cc82d203-99a1-3bbb-bba8-0814cf3b6cd6",
+   "name": "BRUT- Blue River Ultra Trail-ProEvent",
+   "date": "2027-04-17",
+   "endDate": "2027-04-18",
+   "town": "Le Mont-Dore",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
+  },
+  {
    "id": "05d3184c-92b7-3138-9e81-f101f37ae427",
    "name": "l'Ulteam trail Eco",
    "date": "2027-04-17",
@@ -2259,7 +2292,7 @@
    "department": "12",
    "distances": [],
    "trail": true,
-   "url": "https://www.action12.fr/"
+   "url": "https://www.action12.net/event/trans-aubrac"
   },
   {
    "id": "1ad4d084-a08d-396c-9fd7-6d7aeb06369e",
@@ -2708,7 +2741,7 @@
    "id": "b862fe16-818b-36b1-baf6-fb753dfd5f66",
    "name": "Marathon de la Bière au Coeur du Forez - 5ème édition",
    "date": "2027-05-14",
-   "endDate": "2027-05-16",
+   "endDate": "2027-05-17",
    "town": "Montbrison",
    "department": "42",
    "distances": [
@@ -2887,6 +2920,16 @@
    "url": null
   },
   {
+   "id": "2d13cea6-3792-33b4-87b7-ea40a94b6a90",
+   "name": "Trail de l'Ilot-Pro Event",
+   "date": "2027-05-20",
+   "town": "Nouméa",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
+  },
+  {
    "id": "48847d7f-9279-34b8-97c9-a938d628b9de",
    "name": "1ere édition : Marathon des Saveurs Normandes",
    "date": "2027-05-22",
@@ -2960,6 +3003,16 @@
    "distances": [],
    "trail": true,
    "url": "https://www.chtitrail.com/"
+  },
+  {
+   "id": "ef740e5d-9686-3461-9d64-d7e7a9fddaf4",
+   "name": "Hybride Trail Tontouta- Fit energy",
+   "date": "2027-05-23",
+   "town": "Païta",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": null
   },
   {
    "id": "29c8d6d9-e558-3205-9cb6-52e1b246e37e",
@@ -3128,7 +3181,7 @@
    "department": "46",
    "distances": [],
    "trail": true,
-   "url": "https://chrono-start.com/calendrier/"
+   "url": "https://chrono-start.com/events/trail-du-rocamadour/"
   },
   {
    "id": "41f33a7c-fab2-3931-89ec-86055738abe0",
@@ -3297,6 +3350,16 @@
    "url": "https://www.espace-competition.com/index.php?module=inscription&comp=3081&fbclid=IwY2xjawPv5UhleHRuA2FlbQIxMABicmlkETB3MUJZemtiYmllaHNrTGJKc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqupCux17XvVDUryE2rbU"
   },
   {
+   "id": "2c0ed543-2de8-3848-b882-59630bbebdfd",
+   "name": "Trail des cagous",
+   "date": "2027-06-13",
+   "town": "Bouloupari",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
    "id": "a796d07c-f804-3dce-bbd0-689b5932ed6f",
    "name": "Trails Bozel - Mont Jovet : Marche",
    "date": "2027-06-13",
@@ -3393,7 +3456,7 @@
   },
   {
    "id": "55247175-834a-3dcd-91e4-f8f24ff32e4e",
-   "name": "Trail et course nature - La montée du KAO",
+   "name": "Trail et course nature - Montée du KAO",
    "date": "2027-06-20",
    "town": "La Jonchère-Saint-Maurice",
    "department": "87",
@@ -3504,7 +3567,7 @@
     130
    ],
    "trail": true,
-   "url": "https://migoual.com/"
+   "url": "https://asgc12.wixsite.com/migoual"
   },
   {
    "id": "fdec42b8-8d45-3d9d-8c1b-60dd566077c2",
@@ -3519,6 +3582,18 @@
    ],
    "trail": true,
    "url": null
+  },
+  {
+   "id": "5ea31fb4-702d-3972-8acf-00afb556df0e",
+   "name": "Blue Batrail – 18 km-Pro Event",
+   "date": "2027-07-04",
+   "town": "Dumbéa",
+   "department": "988",
+   "distances": [
+    18
+   ],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
   },
   {
    "id": "faf282a3-72c6-3012-be13-1d7733794e75",
@@ -3702,6 +3777,16 @@
    "url": null
   },
   {
+   "id": "27166628-b48b-3dab-a16e-41000e7b11de",
+   "name": "Trail de l'espoir-Pro Events",
+   "date": "2027-08-01",
+   "town": "Le Mont-Dore",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
+  },
+  {
    "id": "2951fd80-5269-3399-95b2-d71f21def2ab",
    "name": "Trail des étoiles filantes",
    "date": "2027-08-06",
@@ -3763,6 +3848,16 @@
    "url": null
   },
   {
+   "id": "09f410fa-01b8-31de-aecd-e7d27386f1ed",
+   "name": "Trail semi-nocture - Les Étoiles de la Baie",
+   "date": "2027-08-21",
+   "town": "Plomeur",
+   "department": "29",
+   "distances": [],
+   "trail": true,
+   "url": "http://lesetoilesdelabaie.fr/"
+  },
+  {
    "id": "1d7f791c-dff8-3724-86d6-09026bb6d1bf",
    "name": "Le GouRunTrail : 1ère édition",
    "date": "2027-08-29",
@@ -3787,6 +3882,18 @@
    "url": "https://www.marathondesoussailles.fr/"
   },
   {
+   "id": "0590d8a3-51cd-3570-8179-97b635b7891e",
+   "name": "Marathon International Mobil de Nouvelle-Calédonie",
+   "date": "2027-08-29",
+   "town": "Nouméa",
+   "department": "988",
+   "distances": [
+    42.2
+   ],
+   "trail": false,
+   "url": "https://www.marathon-nouvellecaledonie.com/"
+  },
+  {
    "id": "d5bda042-5d0e-3fae-8a41-f6b549e4219f",
    "name": "Trail Diège et Collines, la course en Haute-Corrèze",
    "date": "2027-08-29",
@@ -3795,6 +3902,16 @@
    "distances": [],
    "trail": true,
    "url": "https://www.elanussel.fr/"
+  },
+  {
+   "id": "ebbf257e-53bc-3524-a361-78984706de52",
+   "name": "RAID LA PISTE -Trail des grandes fougères",
+   "date": "2027-09-05",
+   "town": "Farino",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": null
   },
   {
    "id": "efe1b29b-44cf-3884-9125-ebfe1ee3ab23",
@@ -3861,6 +3978,17 @@
    "distances": [],
    "trail": false,
    "url": "https://www.lesportif.com/"
+  },
+  {
+   "id": "b60b24db-1552-3afc-9000-840b8846a1dc",
+   "name": "Ultra Trail de Nouvelle-Calédonie-UTNC",
+   "date": "2027-09-17",
+   "endDate": "2027-09-19",
+   "town": "Yaté",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": null
   },
   {
    "id": "527d9f36-15d5-37bc-8700-3a6057c6c550",
@@ -3961,6 +4089,16 @@
    "url": "https://esva.fr/"
   },
   {
+   "id": "56639ac2-9ad9-3d0e-82b1-424496a79127",
+   "name": "Run In Lyon by Harmonie Mutuelle",
+   "date": "2027-10-03",
+   "town": "Lyon",
+   "department": "69",
+   "distances": [],
+   "trail": false,
+   "url": "http://www.runinlyon.com/"
+  },
+  {
    "id": "aedcd59e-597c-33e4-8a0e-65881f3987da",
    "name": "Trail de Najac",
    "date": "2027-10-03",
@@ -3983,6 +4121,16 @@
    ],
    "trail": true,
    "url": "https://www.facebook.com/p/Trail-des-Hautes-Mynes-Massif-des-Vosges-61553632845715"
+  },
+  {
+   "id": "0e590658-4e58-38f9-b2bd-ce87b4b19de3",
+   "name": "Trail de la Ouenghi- Pro EVENTS",
+   "date": "2027-10-10",
+   "town": "Bouloupari",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://www.proevents.nc/"
   },
   {
    "id": "8bdc4ea0-b99e-38de-95fd-489dde989104",
@@ -4028,6 +4176,16 @@
    "distances": [],
    "trail": true,
    "url": "https://trailencoterotie.fr/"
+  },
+  {
+   "id": "72a14d53-b6d4-34fb-a529-aae9b3ed5910",
+   "name": "Les foulées hantées du Quillio",
+   "date": "2027-10-30",
+   "town": "Le Quillio",
+   "department": "22",
+   "distances": [],
+   "trail": false,
+   "url": null
   },
   {
    "id": "917215a4-8935-39e4-8ad3-171f1d022c13",
