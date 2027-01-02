@@ -2,8 +2,8 @@
  "source": "DATAtourisme",
  "sourceUrl": "https://www.datatourisme.fr",
  "licence": "Licence Ouverte (Etalab)",
- "updated": "2027-01-01",
- "count": 380,
+ "updated": "2027-01-02",
+ "count": 384,
  "races": [
   {
    "id": "418a719a-d86f-3a69-9b64-5d491c34b515",
@@ -1196,6 +1196,16 @@
    "distances": [],
    "trail": true,
    "url": "https://bnaturerunning.wixsite.com/accueil/le-trail-des-chataigniers"
+  },
+  {
+   "id": "b28bdff8-cfa0-33e9-aa2b-54b92636cee9",
+   "name": "Trail des Iraiductibles",
+   "date": "2027-03-07",
+   "town": "Clères",
+   "department": "76",
+   "distances": [],
+   "trail": true,
+   "url": "https://les-iraiductibles.jimdofree.com/"
   },
   {
    "id": "790ac8ef-6923-39b1-95ee-f2b6b395399b",
@@ -3488,6 +3498,16 @@
    "url": "https://www.lesfouleesdugois.com/"
   },
   {
+   "id": "3ba2b86c-88bc-3498-8ce9-24e4da8db630",
+   "name": "Corrida des Fêtes de la Saint-Jean",
+   "date": "2027-06-27",
+   "town": "Saint-Sever",
+   "department": "40",
+   "distances": [],
+   "trail": false,
+   "url": "https://www.billetweb.fr/pro/afss"
+  },
+  {
    "id": "651755ea-c02b-32a2-808f-fb6dbf81a5cf",
    "name": "Grand Duc Trail de Chartreuse - 38ème édition",
    "date": "2027-06-27",
@@ -3828,6 +3848,16 @@
    "url": "https://www.trailducorbier.com/"
   },
   {
+   "id": "5e0da14f-ac4b-3d42-93ae-4493872b3319",
+   "name": "La Caledonnienne-Trail",
+   "date": "2027-08-08",
+   "town": "Dumbéa",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": null
+  },
+  {
    "id": "7c08d0ad-cb55-336f-be67-2544b9aa863c",
    "name": "La Ronde des Bouscatiers",
    "date": "2027-08-13",
@@ -3856,6 +3886,16 @@
    "distances": [],
    "trail": true,
    "url": "http://lesetoilesdelabaie.fr/"
+  },
+  {
+   "id": "03eec2c2-a44b-3848-a83f-3a26afd59b71",
+   "name": "Trail de la Tamoa-Challenge Organisation",
+   "date": "2027-08-22",
+   "town": "Païta",
+   "department": "988",
+   "distances": [],
+   "trail": true,
+   "url": "https://challenge-org.nc/"
   },
   {
    "id": "1d7f791c-dff8-3724-86d6-09026bb6d1bf",
